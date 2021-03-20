@@ -6,8 +6,7 @@ This will be the place to find the latest documentation about Noisedeck and its 
 
 [Discussions](https://github.com/noisedeck/noisedeck-public/discussions)
 
-- module documentation 
-- short tutorials
-- links to discussion, issues
+[Modules](https://github.com/noisedeck/noisedeck-public/wiki/Modules)
+
 
 
