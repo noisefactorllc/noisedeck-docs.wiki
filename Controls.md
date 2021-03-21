@@ -12,11 +12,12 @@
 
 🎞 Save current canvas as an MP4 video (pro)
 
-⚙ Configure your settings (pro)
-
 ❓ View about page, which contains links to credits and our policies
 
+⚙ Configure your settings (pro)
+
 ➡ Sign out of your Noisedeck Pro account (pro)
+
 
 ## Per-Module Settings
 
