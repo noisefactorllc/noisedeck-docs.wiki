@@ -8,10 +8,13 @@ Noisedeck was originally designed as a tool to create generative art, but has si
 The recommended usage is to smack the randomizer buttons until something good happens, and then fine-tune the parameters from there. You really can't hurt anything by experimenting, so experiment away!
 
 ## Controls
-Noisedeck has three types of controls: global, per-module, and per-setting.
+Noisedeck has three types of [controls](https://github.com/noisedeck/noisedeck-public/wiki/Controls): global, per-module, and per-setting.
 
 ## Settings
-Pro users are able to customize Noisedeck with a variety of settings.
+Pro users are able to customize Noisedeck with a variety of [settings](https://github.com/noisedeck/noisedeck-public/wiki/Settings).
 
 ## Modules
-Noisedeck has three types of modules: generators or synthesizers, mixers, and post-processing
+Noisedeck has three types of [modules](https://github.com/noisedeck/noisedeck-public/wiki/Modules):
+* Generators or synthesizers - these are your noise inputs
+* Mixers - these combine the two noise inputs
+* Post-processing - these apply effects to the mixed inputs
