@@ -11,7 +11,7 @@ The recommended usage is to smack the randomizer buttons until something good ha
 Noisedeck has three types of [controls](https://github.com/noisedeck/noisedeck-public/wiki/Controls): global, per-module, and per-setting.
 
 ## Settings
-Pro users are able to customize Noisedeck with a variety of [settings](https://github.com/noisedeck/noisedeck-public/wiki/Settings).
+Pro users are able to customize Noisedeck with a variety of [settings](https://github.com/noisedeck/noisedeck-public/wiki/Settings), including the resolution of the output, the length and framerate of recorded animations, and disabling/enabling features.
 
 ## Modules
 Noisedeck has three types of [modules](https://github.com/noisedeck/noisedeck-public/wiki/Modules):
