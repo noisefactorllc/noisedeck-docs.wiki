@@ -2,7 +2,7 @@
 
 Have hours of fun distorting things with this module!
 
-![Cell Refract](https://noisedeck-docs-images.netlify.app/cell-refract.png)
+![Cell Refract](https://noisedeck-docs-images.netlify.app/cell-refract.gif)
 
 ## Settings
 
