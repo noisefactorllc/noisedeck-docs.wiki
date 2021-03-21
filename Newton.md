@@ -1,3 +1,13 @@
 # Newton
 
 Explore the beautiful Newton fractal with this module.
+
+## Settings
+* Palette - sets the color scheme
+* Zoom - zooms into or out of the fractal
+* Speed - sets the animation speed, or how much the fractal changes
+* Rotation - rotates the fractal
+* Offset - adjusts the shape and complexity of the fractal
+* Symmetry - adjusts how many "arms" the fractal has
+* Center X - moves the horizontal center
+* Center Y - moves the vertical center
