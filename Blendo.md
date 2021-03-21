@@ -4,6 +4,8 @@ The Blendo module combines the two noise sources using a variety of familiar fil
 
 Alpha blend mode is a special mode meant to be used with modules with transparency, such as GIF Buddy, Glypho, and Pixy, to select which module is shown in front of the other.
 
+![Blendo](https://noisedeck-docs-images.netlify.app/blendo.png)
+
 ## Settings
 * Mode - selects the blend mode
 * Mix - mixes noise a with noise b
