@@ -5,3 +5,13 @@ The Noisemaker module is a mini version of the algorithm powering [Noisemaker Bo
 Tip: Try adjusting the "scale" and/or "loop scale" settings if you find the noise to be too noisy.
 
 Mobile tip: "Bicubic" interp can run slow on less-powerful phones. If you run into this, try switching to "budget" or "cosine".
+
+## Settings
+* Scale - makes the noise larger or smaller
+* Interp - sets the "interpolation", or shape of the noise
+* Refract - adjusts how shiny or glassy the noise is
+* Loop Offset - sets the function that modifies the noise and causes the animation to loop
+* Loop Scale - makes the looping function larger or smaller
+* Loop Power - makes the looping function more or less intense
+* Hue Rotate - adjusts which colors Noisemaker uses
+* Hue Range - adjusts how many colors Noisemaker uses
