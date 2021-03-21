@@ -7,4 +7,4 @@ Quadruple Tap is a simple module that blends four colors together.
 * Color 2 - sets the top right corner color
 * Color 3 - sets the bottom left corner color
 * Color 4 - sets the bottom right corner color
-* Animate - turns on or off color animation
+* Animate - turns color animation on or off 
