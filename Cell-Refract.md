@@ -4,10 +4,10 @@ Have hours of fun distorting things with this module!
 
 ## Settings
 
-* Metric - sets the "distance metric", or the shape of the cells
+* Metric - selects the "distance metric", or the shape of the cells
 * Scale - makes the cells larger or smaller
 * Refract - sets the amount of distortion
-* Loop Offset - sets the function that moves the cells and causes the animation to loop
+* Loop Offset - selects the function that moves the cells and causes the animation to loop
 * Loop Scale - makes the looping function larger or smaller
 * Loop Power - makes the looping function more or less intense
 * Effect - selects an effect filter
