@@ -4,6 +4,8 @@ Haywire is a simple two-color module for creating patterns from shapes.
 
 Tip: Try adjusting the scale and skew to create interference patterns!
 
+![Haywire](https://noisedeck-docs-images.netlify.app/haywire.png)
+
 ## Settings
 * Pattern - selects the shape that makes up the haywire pattern
 * Scale - makes the pattern larger or smaller
