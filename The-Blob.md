@@ -4,7 +4,7 @@ This module creates two-color blobs reminiscent of lava lamps.
 
 ## Settings
 * Scale - sets how many blobs there are
-* Loop Offset - sets the function that moves the blobs and causes the animation to loop
+* Loop Offset - selects the function that moves the blobs and causes the animation to loop
 * Loop Scale - makes the looping function larger or smaller
 * Loop Power - makes the looping function more or less intense
 * Color 1 - sets the blob color
