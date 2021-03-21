@@ -2,6 +2,8 @@
 
 The Cell Noise module has delightful repeating cells of various shapes.
 
+![Cell Noise](https://noisedeck-docs-images.netlify.app/cell-noise.png)
+
 ## Settings
 
 * Palette - selects the color scheme
