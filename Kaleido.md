@@ -2,6 +2,8 @@
 
 Here's another port of a Noisemaker preset. As the name implies, it's kaleidoscopic!
 
+![Kaleido](https://noisedeck-docs-images.netlify.app/kaleido.png)
+
 ## Settings
 
 * Sides - sets the number of sides for the kaleidoscope
