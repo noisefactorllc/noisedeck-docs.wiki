@@ -2,6 +2,8 @@
 
 This module is a port of the Noisemaker preset of the same name.
 
+![Glitchin Out](https://noisedeck-docs-images.netlify.app/glitchin-out.png)
+
 ## Settings
 
 * Glitchiness - sets strength of the glitch effect
