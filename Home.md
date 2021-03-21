@@ -1,4 +1,4 @@
-# Welcome to Noisedeck's Documentation Wiki!
+# Welcome to Noisedeck's Documentation!
 
 This wiki contains the latest documentation for Noisedeck.
 
