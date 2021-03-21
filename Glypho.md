@@ -5,10 +5,10 @@ Glypho is a module for adding brief styled text to your creations. Please note t
 Emojis do work and are a lot of fun!
 
 ## Settings
-* Font - choose the font to use for your text
+* Font - selects the font to use for your text
 * Position - snaps the text to the specified location
-* Text - the text you want to display
-* Color - the color of the text
+* Text - sets the text you want to display
+* Color - sets the color of the text
 * Scale - makes the text larger or smaller
 * Offset X - moves the text horizontally
 * Offset Y - moves the text vertically
