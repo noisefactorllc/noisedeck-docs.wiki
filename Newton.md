@@ -3,7 +3,7 @@
 Explore the beautiful Newton fractal with this module.
 
 ## Settings
-* Palette - sets the color scheme
+* Palette - selects the color scheme
 * Zoom - zooms into or out of the fractal
 * Speed - sets the animation speed, or how much the fractal changes
 * Rotation - rotates the fractal
