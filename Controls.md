@@ -2,7 +2,7 @@
 
 ## Global Controls
 
-🎲 Randomizes all modules and settings, except those that are pinned or locked
+🎲 Randomize all modules and settings, except those that are pinned or locked
 
 ▶  and  ⏸   Play/pause animation. Pausing is useful if you want to save a still image.
 
@@ -25,7 +25,7 @@
 
 🔒 Lock/unlock this module. Locked modules will not be randomized.
 
-🎲 Randomizes settings for this module only
+🎲 Randomize settings for this module only
 
 🔁  Reset this module to the default values. Settings that are locked will not be reset.
 
