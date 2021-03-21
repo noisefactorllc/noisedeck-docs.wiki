@@ -1,6 +1,6 @@
 # GIF Buddy
 
-GIF Buddy allows you to load animated GIFs into Noisedeck. Please note that the GIF decoder has problems with certain types of GIFs, and not all possible GIFs will work.
+GIF Buddy is a pro-only module that allows you to load animated GIFs into Noisedeck. Please note that the GIF decoder has problems with some GIFs, so not all possible GIFs will work.
 
 ## Settings
 * Image File - loads the GIF into Noisedeck on your device
