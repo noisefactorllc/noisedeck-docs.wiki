@@ -14,6 +14,10 @@
 
 ⚙ Configure your settings (pro)
 
+❓ View about page, which contains links to credits and our policies
+
+➡ Sign out of your Noisedeck Pro account (pro)
+
 ## Per-Module Settings
 
 📌  Pin/unpin this module. Pinned modules are "sticky" and will not be randomized to a different module. Their settings WILL be randomized, though.
