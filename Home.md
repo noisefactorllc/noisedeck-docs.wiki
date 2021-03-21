@@ -6,4 +6,8 @@ We are now tracking our development on the [Noisedeck Public Roadmap](https://gi
 
 Please join our [discussion forums](https://github.com/noisedeck/noisedeck-public/discussions)! Here you can introduce yourself, share works you've created with Noisedeck, give us feedback, or report issues.
 
+[Controls](https://github.com/noisedeck/noisedeck-public/wiki/Controls)
+
+[Settings](https://github.com/noisedeck/noisedeck-public/wiki/Settings)
+
 [Modules](https://github.com/noisedeck/noisedeck-public/wiki/Modules)
