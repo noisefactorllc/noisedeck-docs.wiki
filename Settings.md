@@ -3,7 +3,8 @@
 Settings are a Pro feature that are accessible from the gear icon on the main control bar.
 
 ### Resolution
-You can set the width and height of your Noisedeck output here. (Default is 720 x 720)  
+You can set the width and height of your Noisedeck output here. (Default is 720 x 720, minimum is 32 x 32 and maximum is 2048 x 2048)  
+
 You'll need to use the "apply" button to actually apply the settings. 
 
 Please note that the video encoder requires even-numbered resolutions.
