@@ -12,6 +12,8 @@
 
 🎞 Save current canvas as an MP4 video (pro)
 
+⚙ Configure your settings (pro)
+
 ## Per-Module Settings
 
 📌  Pin/unpin this module. Pinned modules are "sticky" and will not be randomized to a different module. Their settings WILL be randomized, though.
