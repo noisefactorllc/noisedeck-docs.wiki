@@ -1,6 +1,6 @@
 # Glypho
 
-Glypho is a module for adding brief styled text to your creations. Please note that due to a limitation in the text drawing API, multiline text is not supported and line breaks will be ignored.
+Glypho is a module for adding brief styled text to your creations. Please note that due to a limitation in the text drawing API, multiline text is not supported and line breaks are ignored.
 
 Emojis do work and are a lot of fun!
 
