@@ -2,7 +2,7 @@
 
 ## Global Controls
 
-🎲 Randomizes settings. The large button at the top randomizes all the modules and settings. The smaller button on the individual modules randomizes settings for that module only.
+🎲 Randomizes all modules and settings, except those that are pinned or locked
 
  ▶  and  ⏸   Play/pause animation. Pausing is useful if you want to save a still image.
 
@@ -15,6 +15,8 @@
 📌  Pin/unpin this module. Pinned modules are "sticky" and will not be randomized to a different module. Their settings WILL be randomized, though.
 
 🔒 Lock/unlock this setting or module. Locked settings and modules will not be randomized.
+
+🎲 Randomizes settings for this module only
 
 🔁  Reset this module to the default values. Settings that are locked will not be reset.
 
