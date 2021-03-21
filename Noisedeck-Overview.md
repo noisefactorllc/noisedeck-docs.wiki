@@ -14,7 +14,7 @@ Noisedeck has three types of [controls](https://github.com/noisedeck/noisedeck-d
 * Per-setting - these controls are next to the individual module settings and affect only that setting
 
 ## Settings
-Pro users are able to customize Noisedeck with a variety of [settings](https://github.com/noisedeck/noisedeck-docs/wiki/Settings), including the resolution of the output, the length and framerate of recorded animations, and disabling/enabling features.
+Pro users are able to customize Noisedeck with a variety of [settings](https://github.com/noisedeck/noisedeck-docs/wiki/Settings), including the resolution of the output, the length and framerate of recorded animations, and the enabling and disabling of features.
 
 ## Modules
 Noisedeck has three types of [modules](https://github.com/noisedeck/noisedeck-docs/wiki/Modules):
