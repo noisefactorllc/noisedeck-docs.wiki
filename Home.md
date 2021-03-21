@@ -10,4 +10,3 @@ Please join our [discussion forum](https://github.com/noisedeck/noisedeck-public
 
 ## Contacting Us
 Besides the discussion forum, we can be reached on [Twitter](https://twitter.com/noisedeck) or by [email](mailto:noisedeck.art@gmail.com).
-
