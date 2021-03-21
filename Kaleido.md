@@ -5,7 +5,7 @@ Here's another port of a Noisemaker preset. As the name implies, it's kaleidosco
 ## Settings
 
 * Sides - sets the number of sides for the kaleidoscope
-* Shape - sets the number of sides coming from the center of the kaleidoscope
+* Shape - selects the shape of the center of the kaleidoscope
 * Rotation - sets rotation to a specified direction or turns it off
 * Pixels - pixelates the output
 * Loop Power - sets the intensity of the looping function
