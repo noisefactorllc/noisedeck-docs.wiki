@@ -23,10 +23,14 @@
 
 📌  Pin/unpin this module. Pinned modules are "sticky" and will not be randomized to a different module. Their settings WILL be randomized, though.
 
-🔒 Lock/unlock this setting or module. Locked settings and modules will not be randomized.
+🔒 Lock/unlock this module. Locked modules will not be randomized.
 
 🎲 Randomizes settings for this module only
 
 🔁  Reset this module to the default values. Settings that are locked will not be reset.
 
+## Per-Setting Controls
+
 ▶  Turn on/off autoplay for this setting. Autoplay automatically changes the values for that setting. The automatic changes are randomized and will be different every time you enable/disable it.
+
+🔒 Lock/unlock this setting. Locked settings will not be randomized.
