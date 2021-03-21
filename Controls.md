@@ -1,7 +1,6 @@
 # Controls
 
-Buttons
-What are all these buttons?
+## Global Controls
 
    Randomizes settings. The large button at the top randomizes all the modules and settings. The smaller button on the individual modules randomizes settings for that module only.
 
@@ -10,6 +9,8 @@ What are all these buttons?
    Save current canvas as a PNG
 
    Save current canvas as an animated GIF
+
+## Per-Module Settings
 
    Pin/unpin this module. Pinned modules are "sticky" and will not be randomized to a different module. Their settings WILL be randomized, though
 
