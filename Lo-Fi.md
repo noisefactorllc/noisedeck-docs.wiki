@@ -2,6 +2,8 @@
 
 Bring those analog vibes back.
 
+![Lo-Fi](https://noisedeck-docs-images.netlify.app/lo-fi.png)
+
 ## Settings
 
 * Effect - selects an effect to use
