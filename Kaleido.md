@@ -2,7 +2,7 @@
 
 Here's another port of a Noisemaker preset. As the name implies, it's kaleidoscopic!
 
-![Kaleido](https://noisedeck-docs-images.netlify.app/kaleido.png)
+![Kaleido](https://noisedeck-docs-images.netlify.app/kaleido.gif)
 
 ## Settings
 
