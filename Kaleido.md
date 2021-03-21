@@ -11,7 +11,7 @@ Here's another port of a Noisemaker preset. As the name implies, it's kaleidosco
 * Rotation - sets rotation to a specified direction or turns it off
 * Pixels - pixelates the output
 * Loop Power - sets the intensity of the looping function
-* Loop Sides - sets the number of sides on the outer edge of the kaleidoscope
+* Loop Sides - sets the number of sides used by the looping function
 * Effect - selects an effect filter
 * Brightness - adjusts how bright the output is
 * Contrast - adjusts how much contrast the output has
