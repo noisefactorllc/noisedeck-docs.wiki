@@ -2,6 +2,8 @@
 
 This module creates two-color blobs reminiscent of lava lamps.
 
+![The Blob](https://noisedeck-docs-images.netlify.app/the-blob.png)
+
 ## Settings
 * Scale - sets how many blobs there are
 * Loop Offset - selects the function that moves the blobs and causes the animation to loop
