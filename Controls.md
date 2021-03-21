@@ -4,11 +4,13 @@
 
 🎲 Randomizes all modules and settings, except those that are pinned or locked
 
- ▶  and  ⏸   Play/pause animation. Pausing is useful if you want to save a still image.
+▶  and  ⏸   Play/pause animation. Pausing is useful if you want to save a still image.
 
- 🖼  Save current canvas as a PNG
+🖼  Save current canvas as a PNG
 
- 📽  Save current canvas as an animated GIF
+📽  Save current canvas as an animated GIF
+
+🎞 Save current canvas as an MP4 video (pro)
 
 ## Per-Module Settings
 
