@@ -1,6 +1,6 @@
 # Settings
 
-Settings are a Pro feature that are accessible from the ⚙ on the main control bar.
+Settings are a Pro feature that is accessible from the ⚙ on the main control bar.
 
 ### Resolution
 You can set the width and height of your Noisedeck output here. You'll need to use the "apply" button to actually apply the settings. (Default is 720 x 720, minimum is 32 x 32 and maximum is 2048 x 2048)  
