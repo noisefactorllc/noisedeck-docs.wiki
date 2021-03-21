@@ -9,5 +9,5 @@ We are now tracking our development on the [Noisedeck Public Roadmap](https://gi
 Please join our [discussion forum](https://github.com/noisedeck/noisedeck-public/discussions)! Here you can introduce yourself, share works you've created with Noisedeck, give us feedback, or report issues. Please note that you will need a GitHub account (it's free) to post to the forum.
 
 ## Contacting Us
-We can be reached on [Twitter](https://twitter.com/noisedeck) or by [email](mailto:noisedeck.art@gmail.com).
+Besides the discussion forum, we can be reached on [Twitter](https://twitter.com/noisedeck) or by [email](mailto:noisedeck.art@gmail.com).
 
