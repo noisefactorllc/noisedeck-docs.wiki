@@ -18,3 +18,6 @@ You can choose to enable or disable the Noisedeck watermark. (Default is disable
 
 ### Allow Camera
 If you disable this, Noisedeck will not use the All-Seeing-Eye module and will never activate your camera. (Default is enabled)
+
+### Reset
+This button resets all of the settings to their default values.
