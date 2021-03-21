@@ -2,7 +2,7 @@
 
 This module is a port of the Noisemaker preset of the same name.
 
-![Glitchin Out](https://noisedeck-docs-images.netlify.app/glitchin-out.png)
+![Glitchin Out](https://noisedeck-docs-images.netlify.app/glitchin-out.gif)
 
 ## Settings
 
