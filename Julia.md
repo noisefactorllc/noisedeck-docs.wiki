@@ -7,7 +7,7 @@ It takes a little patience and experimentation, but we think the results are wor
 Tip: Turn the speed way down when zoomed in.
 
 ## Settings
-* Palette - sets the color scheme
+* Palette - selects the color scheme
 * Zoom - zooms into or out of the fractal
 * Speed - sets the animation speed, or how much the fractal changes
 * Rotation - rotates the fractal
