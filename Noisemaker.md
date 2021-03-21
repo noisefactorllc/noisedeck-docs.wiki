@@ -8,9 +8,9 @@ Mobile tip: "Bicubic" interp can run slow on less-powerful phones. If you run in
 
 ## Settings
 * Scale - makes the noise larger or smaller
-* Interp - sets the "interpolation", or shape of the noise
+* Interp - selects the "interpolation", or shape of the noise
 * Refract - adjusts how shiny or glassy the noise is
-* Loop Offset - sets the function that modifies the noise and causes the animation to loop
+* Loop Offset - selects the function that modifies the noise and causes the animation to loop
 * Loop Scale - makes the looping function larger or smaller
 * Loop Power - makes the looping function more or less intense
 * Hue Rotate - adjusts which colors Noisemaker uses
