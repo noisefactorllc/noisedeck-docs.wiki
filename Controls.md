@@ -19,7 +19,7 @@
 ➡ Sign out of your Noisedeck Pro account (pro)
 
 
-## Per-Module Settings
+## Per-Module Controls
 
 📌  Pin/unpin this module. Pinned modules are "sticky" and will not be randomized to a different module. Their settings WILL be randomized, though.
 
@@ -29,4 +29,4 @@
 
 🔁  Reset this module to the default values. Settings that are locked will not be reset.
 
-▶  Turn on/off autoplay for this setting. Autoplay automatically changes the values for that setting. The automatic changes are randomized and will reset every time you enable/disable it.
+▶  Turn on/off autoplay for this setting. Autoplay automatically changes the values for that setting. The automatic changes are randomized and will be different every time you enable/disable it.
