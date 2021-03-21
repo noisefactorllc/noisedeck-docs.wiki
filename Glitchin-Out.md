@@ -6,8 +6,8 @@ This module is a port of the Noisemaker preset of the same name.
 
 * Glitchiness - sets strength of the glitch effect
 * Aberration - sets the amount of aberration, or color fringing
-* Width - sets the width of the individual glitch rectangles
-* Height - sets the height of the individual glitch rectangles
+* Width - sets the width of the glitch rectangles
+* Height - sets the height of the glitch rectangles
 * Scanlines - sets the amount of this VHS error effect
 * Vignette - darkens (negative) or brightens (positive)the corners
 * Brightness - adjusts how bright the output is
