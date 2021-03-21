@@ -2,6 +2,8 @@
 
 The Pixy module enables you to add your own images to your creations.
 
+![Pixy](https://noisedeck-docs-images.netlify.app/pixy.png)
+
 ## Settings
 * Image File - loads the image into Noisedeck on your device
 * Position - snaps the image to the specified location
