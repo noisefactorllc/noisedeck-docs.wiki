@@ -11,7 +11,3 @@ Please join our [discussion forum](https://github.com/noisedeck/noisedeck-public
 ## Contacting Us
 We can be reached on [Twitter](https://twitter.com/noisedeck) or by [email](mailto:noisedeck.art@gmail.com).
 
-## Noisedeck Components
-* [Controls](https://github.com/noisedeck/noisedeck-public/wiki/Controls)
-* [Settings](https://github.com/noisedeck/noisedeck-public/wiki/Settings)
-* [Modules](https://github.com/noisedeck/noisedeck-public/wiki/Modules)
