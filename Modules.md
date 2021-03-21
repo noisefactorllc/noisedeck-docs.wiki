@@ -1,7 +1,5 @@
 # Modules
 
-[Haywire](https://github.com/noisedeck/noisedeck-public/wiki/Haywire)
-
 ## Generator Modules
 * All Seeing Eye (pro)
 * Cell Noise
