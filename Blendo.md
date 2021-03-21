@@ -6,4 +6,6 @@ Alpha blend mode is a special mode meant to be used with modules with transparen
 
 ## Settings
 * Mode - sets the blend mode
-* Mix - sets the amount of noise a or noise b to show. -100 = 100% noise a, 100 = 100% noise b, 0 = 50% of each
+* Mix - mixes noise a with noise b
+
+For the mix setting, a value of -100 outputs 100% noise a. 100 = 100% noise b, and 0 = 50% of each noise a and b.
