@@ -2,6 +2,8 @@
 
 Explore the beautiful Newton fractal with this module.
 
+![Newton](https://noisedeck-docs-images.netlify.app/newton.png)
+
 ## Settings
 * Palette - selects the color scheme
 * Zoom - zooms into or out of the fractal
