@@ -1,6 +1,6 @@
 # Cell Noise
 
-The Cell Noise module has delightful repeating cells of various shapes. This type of noise is also known as Voronoi or Worley noise.
+The Cell Noise module has delightful repeating cells of various shapes.
 
 ## Settings
 
