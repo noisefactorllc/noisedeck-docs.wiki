@@ -1,6 +1,6 @@
 Welcome to Noisedeck's Documentation Wiki!
 
-This will be the place to find the latest documentation about Noisedeck and its ongoing development.
+This will be the place to find the latest documentation for Noisedeck.
 
 We are now tracking our development on the [Noisedeck Public Roadmap](https://github.com/noisedeck/noisedeck-public/projects/1). 
 
