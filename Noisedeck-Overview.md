@@ -9,9 +9,9 @@ The recommended usage is to smack the randomizer buttons until something good ha
 
 ## Controls
 Noisedeck has three types of [controls](https://github.com/noisedeck/noisedeck-docs/wiki/Controls): 
-* Global - these controls are on the main control bar at the top left
-* Per-module - these controls are on the title bar of each module 
-* Per-setting - these controls are next to the individual settings on each module
+* Global - these controls are on the main control bar at the top left and affect all the modules
+* Per-module - these controls are on the title bar of each module and affect only that module
+* Per-setting - these controls are next to the individual module settings and affect only that setting
 
 ## Settings
 Pro users are able to customize Noisedeck with a variety of [settings](https://github.com/noisedeck/noisedeck-docs/wiki/Settings), including the resolution of the output, the length and framerate of recorded animations, and disabling/enabling features.
