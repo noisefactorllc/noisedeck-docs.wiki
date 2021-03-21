@@ -2,11 +2,11 @@
 
 ## Global Controls
 
-   Randomizes settings. The large button at the top randomizes all the modules and settings. The smaller button on the individual modules randomizes settings for that module only.
+🎲  Randomizes settings. The large button at the top randomizes all the modules and settings. The smaller button on the individual modules randomizes settings for that module only.
 
-   and      Play/pause animation. Pausing is useful if you want to save a still image.
+   and     Play/pause animation. Pausing is useful if you want to save a still image.
 
-   Save current canvas as a PNG
+ 🖼  Save current canvas as a PNG
 
    Save current canvas as an animated GIF
 
