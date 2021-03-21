@@ -2,7 +2,7 @@
 
 Bring those analog vibes back.
 
-![Lo-Fi](https://noisedeck-docs-images.netlify.app/lo-fi.png)
+![Lo-Fi](https://noisedeck-docs-images.netlify.app/lo-fi.gif)
 
 ## Settings
 
