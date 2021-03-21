@@ -5,7 +5,7 @@ The Cell Noise module has delightful repeating cells of various shapes.
 ## Settings
 
 * Palette - selects the color scheme
-* Metric - sets the "distance metric", or the shape of the cells
+* Metric - selects the "distance metric", or the shape of the cells
 * Scale - makes the cells larger or smaller
 * Loop Offset - selects the function that moves the cells and causes the animation to loop
 * Loop Scale - makes the looping function larger or smaller
