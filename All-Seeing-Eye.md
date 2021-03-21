@@ -4,4 +4,11 @@ All Seeing Eye is a camera module that makes use of your webcam or mobile camera
 
 Please note that Noisedeck is a client-side app and we don't have access to your camera, or anything you record with it.
 
+## Settings
+* Position - snaps the image to the specified location
+* Scale - makes the image larger or smaller
+* Tiling - repeats the image horizontally, vertically, or neither
+* Offset X - moves the image horizontally
+* Offset Y - moves the image vertically
+
 If you prefer to never use the camera, you can choose to deactivate the module in the [settings](https://github.com/noisedeck/noisedeck-public/wiki/Settings).
