@@ -2,7 +2,7 @@
 
 This module creates two-color blobs reminiscent of lava lamps.
 
-![The Blob](https://noisedeck-docs-images.netlify.app/the-blob.png)
+![The Blob](https://noisedeck-docs-images.netlify.app/the-blob.gif)
 
 ## Settings
 * Scale - sets how many blobs there are
