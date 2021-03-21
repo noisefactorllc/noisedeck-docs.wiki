@@ -2,6 +2,8 @@
 
 Have hours of fun distorting things with this module!
 
+![Cell Refract](https://noisedeck-docs-images.netlify.app/cell-refract.png)
+
 ## Settings
 
 * Metric - selects the "distance metric", or the shape of the cells
