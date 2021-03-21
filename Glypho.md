@@ -4,6 +4,8 @@ Glypho is a module for adding brief styled text to your creations. Please note t
 
 Emojis do work and are a lot of fun!
 
+![Glypho](https://noisedeck-docs-images.netlify.app/glypho.png)
+
 ## Settings
 * Font - selects the font to use for your text
 * Position - snaps the text to the specified location
