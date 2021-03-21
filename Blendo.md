@@ -2,7 +2,7 @@
 
 The Blendo module combines the left and right noise sources using a variety of familiar filters. 
 
-Alpha blend mode is a special mode meant to be used with modules with transparency, such as GIF Buddy, Glypho, and Pixy.
+Alpha blend mode is a special mode meant to be used with modules with transparency, such as GIF Buddy, Glypho, and Pixy, to select which module is shown in front of the other.
 
 ## Settings
 * Mode - sets the blend mode
