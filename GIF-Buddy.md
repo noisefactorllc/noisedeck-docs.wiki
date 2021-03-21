@@ -1,3 +1,11 @@
 # GIF Buddy
 
-GIF Buddy allows you to load animated GIFs into Noisedeck.
+GIF Buddy allows you to load animated GIFs into Noisedeck. Please note that the GIF decoder has problems with certain types of GIFs, and not all possible GIFs will work.
+
+## Settings
+* Image File - loads the GIF into Noisedeck on your device
+* Position - snaps the GIF to the specified location
+* Scale - makes the GIF larger or smaller
+* Tiling - repeats the GIF horizontally, vertically, or neither
+* Offset X - moves the GIF horizontally
+* Offset Y - moves the GIF vertically
