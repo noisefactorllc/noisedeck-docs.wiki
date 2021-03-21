@@ -4,6 +4,8 @@ The Mangler module offers a number of bread-and-butter special effects for manip
 
 Tip: Twitter's GIF file size limit is 15 megs. The "posterize" settings can help you squeeze in under the limit.
 
+![Mangler](https://noisedeck-docs-images.netlify.app/mangler.png)
+
 ## Settings
 
 * Kaleido - sets the number of sides for a simple kaleidoscope effect
