@@ -3,7 +3,7 @@
 The Loopy module offers basic controls for mixing Noisedeck's two noise sources. The mixer features various shapes and noise functions for controlling the blending behavior.
 
 ## Settings
-* Offset - sets the function that blends the two inputs and causes the animation to loop
+* Offset - selects the function that blends the two inputs and causes the animation to loop
 * Reverse - reverses the direction of the blending function
 * Scale - makes the blending function larger or smaller
 * Mix - mixes noise a with noise b
