@@ -4,6 +4,8 @@ GIF Buddy is a pro-only module that allows you to load animated GIFs into Noised
 
 A major feature of GIF Buddy is the ability for you re-import GIFs that you made with Noisedeck, allowing multiple post-processing passes and other interesting things.
 
+![GIF Buddy](https://noisedeck-docs-images.netlify.app/gif-buddy.gif)
+
 ## Settings
 * Image File - loads the GIF into Noisedeck on your device
 * Position - snaps the GIF to the specified location
