@@ -15,6 +15,7 @@
 
 ## Mixer Modules
 * [Blendo](https://github.com/noisedeck/noisedeck-docs/wiki/Blendo)
+* [Cloaking Device](https://github.com/noisedeck/noisedeck-docs/wiki/Cloaking-Device)  
 * [Loopy](https://github.com/noisedeck/noisedeck-docs/wiki/Loopy)
 
 ## Post-Processing Modules
