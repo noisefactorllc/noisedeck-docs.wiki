@@ -1,6 +1,6 @@
 # Cloaking Device
 
-The Cloaking Device module refracts noise b by noise a. 
+Cloaking Device is a pro module that refracts noise b by noise a. 
 
 ![Cloaking Device](https://noisedeck-docs-images.netlify.app/cloaking-device.gif)
 
