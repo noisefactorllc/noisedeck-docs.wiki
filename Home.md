@@ -5,7 +5,7 @@ This wiki contains the latest documentation for Noisedeck.
 Not sure where to start? The [Noisedeck Overview](https://github.com/noisedeck/noisedeck-docs/wiki/Noisedeck-Overview) is a good place.
 
 ## Roadmap
-We are now tracking our development on the [Noisedeck Public Roadmap](https://github.com/noisedeck/noisedeck-docs/projects/1).  
+We are now tracking our development on the [Noisedeck Roadmap](https://github.com/noisedeck/noisedeck-docs/projects/1).  
 
 ## Discussion Forum
 Please join our [discussion forum](https://github.com/noisedeck/noisedeck-docs/discussions)! Here you can introduce yourself, share works you've created with Noisedeck, give us feedback, or report issues. Please note that you will need a GitHub account (it's free) to post to the forum.
