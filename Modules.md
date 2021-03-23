@@ -21,6 +21,6 @@
 * [Cell Refract](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Refract)
 * [Glitchin Out](https://github.com/noisedeck/noisedeck-docs/wiki/Glitchin-Out)
 * [Kaleido](https://github.com/noisedeck/noisedeck-docs/wiki/Kaleido)
-* [Lens](https://github.com/noisedeck/noisedeck-docs/wiki/Lens)
+* [Lens](https://github.com/noisedeck/noisedeck-docs/wiki/Lens) (pro)
 * [Lo-Fi](https://github.com/noisedeck/noisedeck-docs/wiki/Lo-Fi)
 * [Mangler](https://github.com/noisedeck/noisedeck-docs/wiki/Mangler)
