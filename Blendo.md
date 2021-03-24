@@ -1,6 +1,6 @@
 # Blendo
 
-The Blendo module combines the two noise sources using a variety of familiar filters. 
+The Blendo mixer module combines the two noise sources using a variety of familiar filters. 
 
 Alpha blend mode is a special mode meant to be used with modules with transparency, such as GIF Buddy, Glypho, and Pixy, to select which module is shown in front of the other.
 
@@ -10,4 +10,5 @@ Alpha blend mode is a special mode meant to be used with modules with transparen
 * Mode - selects the blend mode
 * Mix - mixes noise a with noise b
 
-For the mix setting, a value of -100 outputs 100% noise a. A value of 100 outputs 100% noise b, and a value of 0 outputs a mix of 50% of each noise.
+For the mix setting, a value of -100 outputs 100% noise a.  
+A value of 100 outputs 100% noise b, and a value of 0 outputs a mix of 50% of each noise.
