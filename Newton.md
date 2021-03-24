@@ -1,6 +1,6 @@
 # Newton
 
-Explore the beautiful Newton fractal with this module.
+Explore the beautiful Newton fractal with this synth module.
 
 ![Newton](https://noisedeck-docs-images.netlify.app/newton.gif)
 
