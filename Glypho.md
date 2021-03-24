@@ -12,5 +12,6 @@ Emojis do work and are a lot of fun!
 * Text - sets the text you want to display
 * Color - sets the color of the text
 * Scale - makes the text larger or smaller
+* Rotate - sets the rotation of the text
 * Offset X - moves the text horizontally
 * Offset Y - moves the text vertically
