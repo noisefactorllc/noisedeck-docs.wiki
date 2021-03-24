@@ -1,6 +1,6 @@
 # GIF Buddy
 
-GIF Buddy is a pro-only module that allows you to load animated GIFs into Noisedeck. Please note that the GIF decoder has problems with some GIFs, so not all possible GIFs will work.
+GIF Buddy is a pro synth module that allows you to load animated GIFs into Noisedeck. Please note that the GIF decoder has problems with some GIFs, so not all possible GIFs will work.
 
 A major feature of GIF Buddy is the ability for you re-import GIFs that you made with Noisedeck, allowing multiple post-processing passes and other interesting things.
 
