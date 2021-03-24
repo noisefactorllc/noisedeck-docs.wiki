@@ -1,6 +1,6 @@
 # Lo-Fi
 
-Bring those analog vibes back.
+Lo-Fi is a post-processing module. Bring those analog vibes back.
 
 ![Lo-Fi](https://noisedeck-docs-images.netlify.app/lo-fi.gif)
 
