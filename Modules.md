@@ -1,6 +1,6 @@
 # Modules
 
-## Generator Modules
+## Synth Modules
 * [All Seeing Eye](https://github.com/noisedeck/noisedeck-docs/wiki/All-Seeing-Eye) (pro)
 * [Cell Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Noise)
 * [GIF Buddy](https://github.com/noisedeck/noisedeck-docs/wiki/GIF-Buddy) (pro)
