@@ -1,6 +1,6 @@
 # Noisemaker
 
-The Noisemaker module is a mini version of the algorithm powering [Noisemaker Bot](https://twitter.com/noisemakerbot).
+The Noisemaker synth module is a mini version of the algorithm powering [Noisemaker Bot](https://twitter.com/noisemakerbot).
 
 Tip: Try adjusting the "scale" and/or "loop scale" settings if you find the noise to be too noisy.
 
