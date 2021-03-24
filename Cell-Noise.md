@@ -1,6 +1,6 @@
 # Cell Noise
 
-The Cell Noise module has delightful repeating cells of various shapes.
+The Cell Noise synth module has delightful repeating cells of various shapes.
 
 ![Cell Noise](https://noisedeck-docs-images.netlify.app/cell-noise.gif)
 
