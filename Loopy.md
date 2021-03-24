@@ -5,8 +5,8 @@ The Loopy mixer module offers basic controls for mixing Noisedeck's two noise so
 ![Loopy](https://noisedeck-docs-images.netlify.app/loopy.gif)
 
 ## Settings
-* Offset - selects the function that blends the two inputs and causes the animation to loop
-* Power - sets the intensity of the looping function
+* Offset - selects the shape of the blending function
+* Power - sets the intensity of the blending function
 * Scale - makes the blending function larger or smaller
 * Mix - mixes noise a with noise b
 
