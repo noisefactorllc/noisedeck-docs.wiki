@@ -1,6 +1,6 @@
 # Julia
 
-The Julia module is a simple interface for creating animated 2D fractals.
+The Julia synth module is a simple interface for creating animated 2D fractals.
 
 It takes a little patience and experimentation, but we think the results are worth it!
 
