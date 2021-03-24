@@ -1,6 +1,6 @@
 # Glitchin Out
 
-This module is a port of the Noisemaker preset of the same name.
+This is a post-processing module that is a port of the Noisemaker preset of the same name.
 
 ![Glitchin Out](https://noisedeck-docs-images.netlify.app/glitchin-out.gif)
 
@@ -11,8 +11,8 @@ This module is a port of the Noisemaker preset of the same name.
 * Width - sets the width of the glitch rectangles
 * Height - sets the height of the glitch rectangles
 * Scanlines - sets the amount of this VHS error effect
-* Vignette - darkens (negative) or brightens (positive) the corners
-* Brightness - adjusts how bright the output is
-* Contrast - adjusts how much contrast the output has
-* Saturation - adjusts how saturated the output is
 * Invert - inverts or flips the color of the output
+* Vignette - darkens (negative) or brightens (positive) the corners
+* Distortion - sets the strength of the distortion
+* Intensity - adjusts the brightness and contrast of the output
+* Saturation - adjusts the saturation of the output
