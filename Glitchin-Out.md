@@ -11,7 +11,7 @@ This module is a port of the Noisemaker preset of the same name.
 * Width - sets the width of the glitch rectangles
 * Height - sets the height of the glitch rectangles
 * Scanlines - sets the amount of this VHS error effect
-* Vignette - darkens (negative) or brightens (positive)the corners
+* Vignette - darkens (negative) or brightens (positive) the corners
 * Brightness - adjusts how bright the output is
 * Contrast - adjusts how much contrast the output has
 * Saturation - adjusts how saturated the output is
