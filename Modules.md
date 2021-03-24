@@ -15,12 +15,12 @@
 
 ## Mixer Modules
 * [Blendo](https://github.com/noisedeck/noisedeck-docs/wiki/Blendo)
-* [Cloaking Device](https://github.com/noisedeck/noisedeck-docs/wiki/Cloaking-Device)  
+* [Cloaking Device](https://github.com/noisedeck/noisedeck-docs/wiki/Cloaking-Device) (pro)  
 * [Loopy](https://github.com/noisedeck/noisedeck-docs/wiki/Loopy)
 
 ## Post-Processing Modules
 * [Cell Refract](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Refract)
-* [Framed](https://github.com/noisedeck/noisedeck-docs/wiki/Framed)  
+* [Framed](https://github.com/noisedeck/noisedeck-docs/wiki/Framed) (pro)  
 * [Glitchin Out](https://github.com/noisedeck/noisedeck-docs/wiki/Glitchin-Out)
 * [Kaleido](https://github.com/noisedeck/noisedeck-docs/wiki/Kaleido)
 * [Lens](https://github.com/noisedeck/noisedeck-docs/wiki/Lens) (pro)
