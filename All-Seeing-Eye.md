@@ -7,8 +7,8 @@ Please note that Noisedeck is a client-side app and we don't have access to your
 ![All Seeing Eye](https://noisedeck-docs-images.netlify.app/all-seeing-eye.gif)
 
 ## Settings
-* Position - snaps the image to the specified location
 * Scale - makes the image larger or smaller
 * Tiling - repeats the image horizontally, vertically, or neither
 * Offset X - moves the image horizontally
 * Offset Y - moves the image vertically
+* Position - snaps the image to the specified location
