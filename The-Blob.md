@@ -1,6 +1,6 @@
 # The Blob
 
-This module creates two-color blobs reminiscent of lava lamps.
+This synth module creates two-color blobs reminiscent of lava lamps.
 
 ![The Blob](https://noisedeck-docs-images.netlify.app/the-blob.gif)
 
