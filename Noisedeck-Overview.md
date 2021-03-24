@@ -18,6 +18,6 @@ Pro users are able to customize Noisedeck with a variety of [settings](https://g
 
 ## Modules
 Noisedeck has three types of [modules](https://github.com/noisedeck/noisedeck-docs/wiki/Modules):
-* Generators or synthesizers - these are the noise inputs
+* Synthesizers or synths - these are the noise inputs
 * Mixers - these combine the two noise inputs
 * Post-processing - these apply effects to the mixed inputs
