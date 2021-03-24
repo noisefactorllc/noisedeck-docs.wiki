@@ -10,9 +10,9 @@ Lens is a pro post-processing module that provides lens distortion, chromatic ab
 * Aberration - sets the amount of aberration, or color fringing
 * Tint - sets the tint color
 * Tint Opacity - sets the opacity of the tint color
+* Loop Scale - makes the looping function larger or smaller
+* Loop Power - makes the looping function more or less intense
 * Vignette - darkens (negative) or brightens (positive) the corners
 * Distortion - sets the strength of the distortion
 * Intensity - adjusts the brightness and contrast of the output
 * Saturation - adjusts the saturation of the output
-* Loop Scale - makes the looping function larger or smaller
-* Loop Power - makes the looping function more or less intense
