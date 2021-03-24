@@ -1,6 +1,6 @@
 # Pixy
 
-The Pixy module enables you to add your own images to your creations.
+The Pixy synth module enables you to add your own images to your creations.
 
 ![Pixy](https://noisedeck-docs-images.netlify.app/pixy.png)
 
