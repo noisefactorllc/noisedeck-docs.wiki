@@ -1,6 +1,6 @@
 # Haywire
 
-Haywire is a simple two-color module for creating patterns from shapes.
+Haywire is a simple two-color synth module for creating patterns from shapes.
 
 Tip: Try adjusting the scale and skew to create interference patterns!
 
