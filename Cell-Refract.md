@@ -1,6 +1,6 @@
 # Cell Refract
 
-Have hours of fun distorting things with this module!
+Cell Refract is a post-processing module that refracts the input using cell noise. Have hours of fun distorting things!
 
 ![Cell Refract](https://noisedeck-docs-images.netlify.app/cell-refract.gif)
 
@@ -9,10 +9,10 @@ Have hours of fun distorting things with this module!
 * Metric - selects the "distance metric", or the shape of the cells
 * Scale - makes the cells larger or smaller
 * Refract - sets the amount of distortion
-* Loop Offset - selects the function that moves the cells and causes the animation to loop
+* Loop Offset - selects the shape of the looping function
 * Loop Scale - makes the looping function larger or smaller
 * Loop Power - makes the looping function more or less intense
 * Effect - selects an effect filter
-* Brightness - adjusts how bright the output is
-* Contrast - adjusts how much contrast the output has
-* Saturation - adjusts how saturated the output is
+* Effect Width - sets the width of the effect filter
+* Intensity - adjusts the brightness and contrast of the output
+* Saturation - adjusts the saturation of the output
