@@ -13,6 +13,6 @@ Bring those analog vibes back.
 * Dots - sets the size of the dots effect
 * Snow - sets the intensity of the snow (noise) effect
 * Vignette - darkens (negative) or brightens (positive) the corners
-* Brightness - adjusts how bright the output is
-* Contrast - adjusts how much contrast the output has
-* Saturation - adjusts how saturated the output is
+* Distortion - sets the strength of the distortion
+* Intensity - adjusts the brightness and contrast of the output
+* Saturation - adjusts the saturation of the output
