@@ -1,6 +1,6 @@
 # Noisedeck Overview
 
-Noisedeck is a virtual console for mixing visual noise. It uses a simple layout which loosely resembles a DJ mixer. You can use a single module for input or mix two modules together, and optionally apply post-processing effects.
+Noisedeck is a virtual console for mixing visual noise. It uses a simple layout which loosely resembles a DJ mixer. You can use a single synth module for input or mix two modules together, and optionally apply post-processing effects.
 
 Noisedeck was originally designed to create generative art, but has since expanded to become a more general purpose tool. 
 
