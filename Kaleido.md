@@ -1,6 +1,6 @@
 # Kaleido
 
-Here's another port of a Noisemaker preset. As the name implies, it's kaleidoscopic!
+This post-processing module is another port of a Noisemaker preset. As the name implies, it's kaleidoscopic!
 
 ![Kaleido](https://noisedeck-docs-images.netlify.app/kaleido.gif)
 
@@ -13,6 +13,6 @@ Here's another port of a Noisemaker preset. As the name implies, it's kaleidosco
 * Loop Power - sets the intensity of the looping function
 * Loop Sides - sets the number of sides used by the looping function
 * Effect - selects an effect filter
-* Brightness - adjusts how bright the output is
-* Contrast - adjusts how much contrast the output has
-* Saturation - adjusts how saturated the output is
+* Effect Width - sets the width of the effect filter
+* Intensity - adjusts the brightness and contrast of the output
+* Saturation - adjusts the saturation of the output
