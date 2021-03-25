@@ -1,10 +1,10 @@
-# Blendo
+# Coalesce
 
-The Blendo mixer module combines the two noise sources using a variety of familiar filters. 
+The Coalesce mixer module combines the two noise sources using a variety of familiar filters. 
 
 Alpha blend mode is a special mode meant to be used with modules with transparency, such as GIF Buddy, Glypho, and Pixy, to select which module is shown in front of the other.
 
-![Blendo](https://noisedeck-docs-images.netlify.app/blendo.gif)
+![Coalesce](https://noisedeck-docs-images.netlify.app/coalesce.gif)
 
 ## Settings
 * Mode - selects the blend mode
