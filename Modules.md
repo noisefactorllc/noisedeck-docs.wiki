@@ -14,9 +14,9 @@
 * [The Blob](https://github.com/noisedeck/noisedeck-docs/wiki/The-Blob)
 
 ## Mixer Modules
-* [Blendo](https://github.com/noisedeck/noisedeck-docs/wiki/Blendo)
 * [Cloaking Device](https://github.com/noisedeck/noisedeck-docs/wiki/Cloaking-Device) (pro)  
-* [Loopy](https://github.com/noisedeck/noisedeck-docs/wiki/Loopy)
+* [Coalesce](https://github.com/noisedeck/noisedeck-docs/wiki/Coalesce)  
+* [Mingler](https://github.com/noisedeck/noisedeck-docs/wiki/Mingler)  
 
 ## Post-Processing Modules
 * [Cell Refract](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Refract)
