@@ -1,8 +1,8 @@
-# Loopy
+# Mingler
 
-The Loopy mixer module offers basic controls for mixing Noisedeck's two noise sources. The mixer features various shapes and noise functions for controlling the blending behavior.
+The Mingler mixer module offers basic controls for mixing Noisedeck's two noise sources. The mixer features various shapes and noise functions for controlling the blending behavior.
 
-![Loopy](https://noisedeck-docs-images.netlify.app/loopy.gif)
+![Mingler](https://noisedeck-docs-images.netlify.app/mingler.gif)
 
 ## Settings
 * Offset - selects the shape of the blending function
