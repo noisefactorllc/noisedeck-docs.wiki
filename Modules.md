@@ -7,6 +7,7 @@
 * [Glypho](https://github.com/noisedeck/noisedeck-docs/wiki/Glypho)
 * [Haywire](https://github.com/noisedeck/noisedeck-docs/wiki/Haywire)
 * [Julia](https://github.com/noisedeck/noisedeck-docs/wiki/Julia)
+* [Kaleido-Synth](https://github.com/noisedeck/noisedeck-docs/wiki/Kaleido-Synth)
 * [Newton](https://github.com/noisedeck/noisedeck-docs/wiki/Newton)
 * [Noisemaker](https://github.com/noisedeck/noisedeck-docs/wiki/Noisemaker)
 * [Pixy](https://github.com/noisedeck/noisedeck-docs/wiki/Pixy)
