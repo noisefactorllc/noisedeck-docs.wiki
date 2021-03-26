@@ -2,6 +2,8 @@
 
 This pro synth combines noise generation and kaleidoscope into a single module.
 
+![Kaleido-Synth](https://noisedeck-docs-images.netlify.app/kaleido-synth.gif)
+
 ## Settings
 * Sides - sets the number of sides for the kaleidoscope
 * Power - sets the intensity of the looping function
