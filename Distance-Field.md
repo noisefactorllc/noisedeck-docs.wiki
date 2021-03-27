@@ -1,0 +1,15 @@
+# Distance Field
+
+The Distance Field synth module combines two loops of various shapes.
+
+![Distance Field](https://noisedeck-docs-images.netlify.app/distance-field.gif)
+
+## Settings
+
+* Loop A - selects the shape of the first loop
+* Loop B - selects the shape of the second loop
+* A Scale - makes loop A larger or smaller
+* B Scale - makes loop B larger or smaller
+* A Power - makes loop A more or less intense
+* B Power - makes loop B more or less intense
+* Palette - selects the color scheme
