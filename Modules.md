@@ -3,6 +3,7 @@
 ## Synth Modules
 * [All Seeing Eye](https://github.com/noisedeck/noisedeck-docs/wiki/All-Seeing-Eye) (pro)
 * [Cell Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Noise)
+* [Distance Field](https://github.com/noisedeck/noisedeck-docs/wiki/Distance-Field) (pro)
 * [GIF Buddy](https://github.com/noisedeck/noisedeck-docs/wiki/GIF-Buddy) (pro)
 * [Glypho](https://github.com/noisedeck/noisedeck-docs/wiki/Glypho)
 * [Haywire](https://github.com/noisedeck/noisedeck-docs/wiki/Haywire)
@@ -13,6 +14,7 @@
 * [Pixy](https://github.com/noisedeck/noisedeck-docs/wiki/Pixy)
 * [Quadruple Tap](https://github.com/noisedeck/noisedeck-docs/wiki/Quadruple-Tap)
 * [The Blob](https://github.com/noisedeck/noisedeck-docs/wiki/The-Blob)
+* [Value Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Value-Noise) (pro)
 
 ## Mixer Modules
 * [Cloaking Device](https://github.com/noisedeck/noisedeck-docs/wiki/Cloaking-Device) (pro)  
