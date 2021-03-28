@@ -2,7 +2,7 @@
 
 This synth module creates two-color blobs reminiscent of lava lamps.
 
-![The Blob](https://noisedeck-docs-images.netlify.app/the-blob.gif)
+![The Blob](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/the-blob.gif)
 
 ## Settings
 * Scale - sets how many blobs there are
