@@ -2,7 +2,7 @@
 
 Explore the beautiful Newton fractal with this synth module.
 
-![Newton](https://noisedeck-docs-images.netlify.app/newton.gif)
+![Newton](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/newton.gif)
 
 ## Settings
 * Palette - selects the color scheme
