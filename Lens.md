@@ -2,7 +2,7 @@
 
 Lens is a pro post-processing module that provides lens distortion, chromatic aberration, and tinting.
 
-![Lens](https://noisedeck-docs-images.netlify.app/lens.gif)
+![Lens](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/lens.gif)
 
 ## Settings
 
