@@ -8,9 +8,9 @@
 
 🖼 Save current canvas as a PNG
 
-📽 Save current canvas as an animated GIF
+📽 Save current canvas as an animated GIF. Button will be red while actively recording.
 
-🎞 Save current canvas as an MP4 video (pro)
+🎞 Save current canvas as an MP4 video (pro). Button will be red while actively recording.
 
 ❓ View about page, which contains links to credits and our policies
 
@@ -34,3 +34,6 @@
 ▶ Toggle autoplay for this setting. Autoplay automatically changes the values for that setting. The changes are randomized and will be different every time you enable/disable it.
 
 🔒 Lock or unlock this setting. Locked settings will not be randomized.
+
+## Recording Controls
+The pro camera module All Seeing Eye has special controls that appear at the bottom of the canvas. You can select the recording mode (PNG, GIF, or MP4). The circle button starts the 3-second recording countdown. The button will turn red when recording starts and return to white when recording has finished.
