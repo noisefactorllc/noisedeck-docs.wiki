@@ -36,4 +36,4 @@
 🔒 Lock or unlock this setting. Locked settings will not be randomized.
 
 ## Recording Controls
-The pro camera module All Seeing Eye has special controls that appear at the bottom of the canvas. You can select the recording mode (PNG, GIF, or MP4). The circle button starts the 3-second recording countdown. The button will turn red when recording starts and return to white when recording has finished.
+The pro camera module All Seeing Eye has special controls that appear at the bottom of the canvas: recording mode (PNG, GIF, or MP4), and the circle recording button. Pressing the button starts the 3-second countdown to begin recording. The button will turn red when recording starts and return to white when recording has finished.
