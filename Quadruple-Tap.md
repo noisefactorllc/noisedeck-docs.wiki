@@ -2,7 +2,7 @@
 
 Quadruple Tap is a simple synth module that blends four colors together.
 
-![Quadruple Tap](https://noisedeck-docs-images.netlify.app/quadruple-tap.png)
+![Quadruple Tap](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/quadruple-tap.png)
 
 ## Settings
 * Color 1 - sets the top left corner color
