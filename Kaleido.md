@@ -2,7 +2,7 @@
 
 This post-processing module is another port of a Noisemaker preset. As the name implies, it's kaleidoscopic!
 
-![Kaleido](https://noisedeck-docs-images.netlify.app/kaleido.gif)
+![Kaleido](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/kaleido.gif)
 
 ## Settings
 
