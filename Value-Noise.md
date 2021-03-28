@@ -2,7 +2,7 @@
 
 The Value Noise pro synth module creates noise similar to the Noisemaker module. It uses a different noise algorithm and has a slightly different look.
 
-![Value Noise](https://noisedeck-docs-images.netlify.app/value-noise.gif)
+![Value Noise](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/value-noise.gif)
 
 ## Settings
 
