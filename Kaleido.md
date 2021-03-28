@@ -9,7 +9,7 @@ This post-processing module is another port of a Noisemaker preset. As the name 
 * Sides - sets the number of sides for the kaleidoscope
 * Shape - selects the shape of the center of the kaleidoscope
 * Rotation - sets rotation to a specified direction or turns it off
-* Pixels - pixelates the output
+* Loop Offset - selects the function that causes the animation to loop
 * Loop Power - sets the intensity of the looping function
 * Loop Sides - sets the number of sides used by the looping function
 * Effect - selects an effect filter
