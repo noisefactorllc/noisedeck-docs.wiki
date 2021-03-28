@@ -1,6 +1,6 @@
 # Distance Field
 
-The Distance Field synth module combines two loops of various shapes.
+The Distance Field pro synth module combines two loops of various shapes.
 
 ![Distance Field](https://noisedeck-docs-images.netlify.app/distance-field.gif)
 
