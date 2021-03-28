@@ -2,7 +2,7 @@
 
 The Cell Noise synth module has delightful repeating cells of various shapes.
 
-![Cell Noise](https://noisedeck-docs-images.netlify.app/cell-noise.gif)
+![Cell Noise](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/cell-noise.gif)
 
 ## Settings
 
