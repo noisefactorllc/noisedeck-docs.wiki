@@ -2,7 +2,7 @@
 
 Cell Refract is a post-processing module that refracts the input using cell noise. Have hours of fun distorting things!
 
-![Cell Refract](https://noisedeck-docs-images.netlify.app/cell-refract.gif)
+![Cell Refract](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/cell-refract.gif)
 
 ## Settings
 
