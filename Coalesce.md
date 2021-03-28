@@ -4,7 +4,7 @@ The Coalesce mixer module combines the two noise sources using a variety of fami
 
 Alpha blend mode is a special mode meant to be used with modules with transparency, such as GIF Buddy, Glypho, and Pixy, to select which module is shown in front of the other.
 
-![Coalesce](https://noisedeck-docs-images.netlify.app/coalesce.gif)
+![Coalesce](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/coalesce.gif)
 
 ## Settings
 * Mode - selects the blend mode
