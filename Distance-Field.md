@@ -2,7 +2,7 @@
 
 The Distance Field pro synth module combines two loops of various shapes.
 
-![Distance Field](https://noisedeck-docs-images.netlify.app/distance-field.gif)
+![Distance Field](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/distance-field.gif)
 
 ## Settings
 
