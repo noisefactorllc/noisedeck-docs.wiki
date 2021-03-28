@@ -2,7 +2,7 @@
 
 The Pixy synth module enables you to add your own images to your creations.
 
-![Pixy](https://noisedeck-docs-images.netlify.app/pixy.png)
+![Pixy](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/pixy.png)
 
 ## Settings
 * Image File - loads the image into Noisedeck on your device
