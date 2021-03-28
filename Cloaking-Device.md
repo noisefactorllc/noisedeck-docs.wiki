@@ -2,7 +2,7 @@
 
 Cloaking Device is a pro mixer module that refracts noise a with noise b, or vice versa. 
 
-![Cloaking Device](https://noisedeck-docs-images.netlify.app/cloaking-device.gif)
+![Cloaking Device](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/cloaking-device.gif)
 
 ## Settings
 * Refract - sets the intensity of the refraction
