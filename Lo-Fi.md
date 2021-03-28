@@ -2,7 +2,7 @@
 
 Lo-Fi is a post-processing module. Bring those analog vibes back.
 
-![Lo-Fi](https://noisedeck-docs-images.netlify.app/lo-fi.gif)
+![Lo-Fi](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/lo-fi.gif)
 
 ## Settings
 
