@@ -4,7 +4,7 @@ The Mangler post-processing module offers a number of bread-and-butter special e
 
 Tip: Twitter's GIF file size limit is 15 megs. The "posterize" settings can help you squeeze in under the limit.
 
-![Mangler](https://noisedeck-docs-images.netlify.app/mangler.gif)
+![Mangler](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/mangler.gif)
 
 ## Settings
 
