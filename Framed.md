@@ -2,7 +2,7 @@
 
 Framed is a pro post-processing module that applies frames and mattes of various shapes and colors to the outer border.
 
-![Framed](https://noisedeck-docs-images.netlify.app/framed.gif)
+![Framed](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/framed.gif)
 
 ## Settings
 * Shape - selects the shape of the frame
