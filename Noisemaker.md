@@ -6,7 +6,7 @@ Tip: Try adjusting the "scale" and/or "loop scale" settings if you find the nois
 
 Mobile tip: "Bicubic" interp can run slow on less-powerful phones. If you run into this, try switching to "budget" or "cosine".
 
-![Noisemaker](https://noisedeck-docs-images.netlify.app/noisemaker.gif)
+![Noisemaker](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/noisemaker.gif)
 
 ## Settings
 * Scale - makes the noise larger or smaller
