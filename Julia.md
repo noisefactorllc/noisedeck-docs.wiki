@@ -6,7 +6,7 @@ It takes a little patience and experimentation, but we think the results are wor
 
 Tip: Turn the speed way down when zoomed in.
 
-![Julia](https://noisedeck-docs-images.netlify.app/julia.gif)
+![Julia](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/julia.gif)
 
 ## Settings
 * Palette - selects the color scheme
