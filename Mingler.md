@@ -2,7 +2,7 @@
 
 The Mingler mixer module offers basic controls for mixing Noisedeck's two noise sources. The mixer features various shapes and noise functions for controlling the blending behavior.
 
-![Mingler](https://noisedeck-docs-images.netlify.app/mingler.gif)
+![Mingler](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/mingler.gif)
 
 ## Settings
 * Offset - selects the shape of the blending function
