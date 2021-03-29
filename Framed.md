@@ -12,6 +12,6 @@ Framed is a pro post-processing module that applies frames and mattes of various
 * Scale - sets the width of the frame
 * Matte Scale - sets the width of the matte
 * Vignette - darkens (negative) or brightens (positive) the corners
-* Distortion - sets the amount of distortion
+* Lens - sets the amount of distortion
 * Intensity - adjusts the brightness and contrast of the output
 * Saturation - adjusts the saturation of the output
