@@ -3,6 +3,7 @@
 ## Synth Modules
 * [All Seeing Eye](https://github.com/noisedeck/noisedeck-docs/wiki/All-Seeing-Eye) (pro)
 * [Cell Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Noise)
+* [Caustic](https://github.com/noisedeck/noisedeck-docs/wiki/Caustic) (pro)
 * [Distance Field](https://github.com/noisedeck/noisedeck-docs/wiki/Distance-Field) (pro)
 * [GIF Buddy](https://github.com/noisedeck/noisedeck-docs/wiki/GIF-Buddy) (pro)
 * [Glypho](https://github.com/noisedeck/noisedeck-docs/wiki/Glypho)
