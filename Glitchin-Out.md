@@ -13,6 +13,6 @@ This is a post-processing module that is a port of the Noisemaker preset of the 
 * Scanlines - sets the amount of this VHS error effect
 * Invert - inverts or flips the color of the output
 * Vignette - darkens (negative) or brightens (positive) the corners
-* Distortion - sets the strength of the distortion
+* Lens - sets the strength of the distortion
 * Intensity - adjusts the brightness and contrast of the output
 * Saturation - adjusts the saturation of the output
