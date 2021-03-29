@@ -13,4 +13,4 @@ Caustic is a pro synth module that creates a colorful projection of light reflec
 * Hue Rotate - adjusts which colors Caustic uses
 * Hue Range - adjusts how many colors Caustic uses
 * Intensity - adjusts the brightness and contrast of the output
-* Distortion - sets the strength of the distortion
+* Lens - sets the strength of the distortion
