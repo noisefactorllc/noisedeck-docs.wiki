@@ -10,6 +10,7 @@
 * [Haywire](https://github.com/noisedeck/noisedeck-docs/wiki/Haywire)
 * [Julia](https://github.com/noisedeck/noisedeck-docs/wiki/Julia)
 * [Kaleido-Synth](https://github.com/noisedeck/noisedeck-docs/wiki/Kaleido-Synth) (pro)
+* [Moodscape](https://github.com/noisedeck/noisedeck-docs/wiki/Moodscape) (pro)
 * [Newton](https://github.com/noisedeck/noisedeck-docs/wiki/Newton)
 * [Noisemaker](https://github.com/noisedeck/noisedeck-docs/wiki/Noisemaker)
 * [Pixy](https://github.com/noisedeck/noisedeck-docs/wiki/Pixy)
@@ -19,7 +20,8 @@
 
 ## Mixer Modules
 * [Cloaking Device](https://github.com/noisedeck/noisedeck-docs/wiki/Cloaking-Device) (pro)  
-* [Coalesce](https://github.com/noisedeck/noisedeck-docs/wiki/Coalesce)  
+* [Coalesce](https://github.com/noisedeck/noisedeck-docs/wiki/Coalesce) 
+* [Magic Mashup](https://github.com/noisedeck/noisedeck-docs/wiki/Magic Mashup) (pro)   
 * [Mingler](https://github.com/noisedeck/noisedeck-docs/wiki/Mingler)  
 
 ## Post-Processing Modules
