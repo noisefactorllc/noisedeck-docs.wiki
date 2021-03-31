@@ -2,7 +2,7 @@
 
 Moodscape is a pro synth module that creates soft, flowing noise using the Oklab colorspace.
 
-![Moodscape](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/moodscape.gif)
+![Moodscape](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/moodscape.png)
 
 ## Settings
 * Scale - makes the noise larger or smaller
