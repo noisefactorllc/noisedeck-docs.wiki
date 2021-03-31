@@ -20,7 +20,7 @@
 
 ## Mixer Modules
 * [Cloaking Device](https://github.com/noisedeck/noisedeck-docs/wiki/Cloaking-Device) (pro)  
-* [Coalesce](https://github.com/noisedeck/noisedeck-docs/wiki/Coalesce) 
+* [Coalesce](https://github.com/noisedeck/noisedeck-docs/wiki/Coalesce)
 * [Magic Mashup](https://github.com/noisedeck/noisedeck-docs/wiki/Magic Mashup) (pro)
 * [Mingler](https://github.com/noisedeck/noisedeck-docs/wiki/Mingler)  
 
