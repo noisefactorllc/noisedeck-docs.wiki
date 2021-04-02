@@ -13,3 +13,9 @@ Moodscape is a pro synth module that creates soft, flowing noise using the Oklab
 * Speed - adjusts the animation speed
 * Hue Rotate - adjusts which colors Moodscape uses
 * Intensity - adjusts the brightness and contrast
+
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+* Seed - sets or randomizes the seed that is used to randomize the noise
+* Wrap - if enabled, Noisedeck will try to make the edges of the image wrap around
