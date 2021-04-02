@@ -21,6 +21,8 @@
 
 ## Per-Module Controls
 
+&#8803; Modules with this control have additional settings for random seeds and/or seamless wrapping.
+
 📌 Pin or unpin this module. Pinned modules are "sticky" and will not be randomized to a different module. Their settings WILL be randomized, though.
 
 🔒 Lock or unlock this module. Locked modules will not be randomized.
