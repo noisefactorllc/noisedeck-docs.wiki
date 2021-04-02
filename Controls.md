@@ -31,7 +31,9 @@
 
 ## Per-Setting Controls
 
-▶ Toggle autoplay for this setting. Autoplay automatically changes the values for that setting. The changes are randomized and will be different every time you enable/disable it.
+▶ Toggle autoplay for this setting. Autoplay automatically changes the values for that setting.
+
+⚙ Toggle the autoplay settings menu. This menu allows you to choose the source, minimum value, and range of the autoplay input.
 
 🔒 Lock or unlock this setting. Locked settings will not be randomized.
 
