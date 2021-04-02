@@ -6,7 +6,7 @@ Moodscape is a pro synth module that creates soft, flowing noise using the Oklab
 
 ## Settings
 * Scale - makes the noise larger or smaller
-* Seed - randomizes the noise
+* Color Mode - selects the color mode to use
 * Ridges - enables or disables a sharper edge to the noise
 * Interp - selects the "interpolation", or shape of the noise
 * Refract - adjusts how shiny or glassy the noise is
