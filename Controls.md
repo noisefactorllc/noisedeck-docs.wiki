@@ -21,7 +21,7 @@
 
 ## Per-Module Controls
 
-&#8803; Modules with this control have additional settings for random seeds and/or seamless wrapping.
+&#8803; This control toggles a menu of additional settings for random seeds and/or seamless wrapping. Not all modules have these features.
 
 📌 Pin or unpin this module. Pinned modules are "sticky" and will not be randomized to a different module. Their settings WILL be randomized, though.
 
