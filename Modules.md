@@ -26,7 +26,7 @@
 
 ## Post-Processing Modules
 * [Cell Refract](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Refract)
-* [Color Lab](https://github.com/noisedeck/noisedeck-docs/wiki/Color-Lab)
+* [Color Lab](https://github.com/noisedeck/noisedeck-docs/wiki/Color-Lab) (pro)
 * [Framed](https://github.com/noisedeck/noisedeck-docs/wiki/Framed) (pro)  
 * [Glitchin Out](https://github.com/noisedeck/noisedeck-docs/wiki/Glitchin-Out)
 * [Kaleido](https://github.com/noisedeck/noisedeck-docs/wiki/Kaleido)
