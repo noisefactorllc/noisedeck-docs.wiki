@@ -20,7 +20,7 @@ You can choose to enable or disable the Noisedeck watermark. (Default is disable
 If you disable this, Noisedeck will not use the All-Seeing-Eye module and will never activate your camera. (Default is enabled)
 
 ### Allow Audio In
-Enables or disables audio input. (Default is enabled)
+Enables or disables audio input. (Default is disabled)
 
 
 ### Reset
