@@ -2,12 +2,20 @@
 
 Settings are a Pro feature that is accessible from the ⚙ on the main control bar.
 
+## General
+
+### 2 Post Modules
+When enabled, this activates a second post-processing module. (Default is disabled)
+
+## Output
+
 ### Resolution
-You can set the width and height of your Noisedeck output here. You'll need to use the "apply" button to actually apply the settings. (Default is 720 x 720, minimum is 32 x 32 and maximum is 2048 x 2048)  
+You can set the width and height of your Noisedeck output here. You can choose one of the presets, or input your own custom resolution. 
+(Default is 720 x 720, minimum is 32 x 32 and maximum is 2048 x 2048)  
 
 Please note that the video encoder requires even-numbered resolutions.
 
-### Loop Seconds
+### Duration
 This is the recording length of the GIF or video. (Default 1.5 seconds, minimum is 0 and maximum is 10)
 
 ### Framerate
@@ -16,12 +24,16 @@ This is the frames per second of the GIF or video. (Default is 20, minimum is 15
 ### Show Watermark
 You can choose to enable or disable the Noisedeck watermark. (Default is disabled)
 
-### Allow Camera
-If you disable this, Noisedeck will not use the All-Seeing-Eye module and will never activate your camera. (Default is enabled)
+## Input
 
-### Allow Audio In
+### Audio In
 Enables or disables audio input. (Default is disabled)
 
+### Camera
+If you disable this, Noisedeck will not use the All-Seeing-Eye module and will never activate your camera. (Default is enabled)
 
-### Reset
+### Sensitivity
+Sets the sensitivity for the audio input. This has not yet been implemented.
+
+## Reset
 This button resets all of the settings to their default values.
