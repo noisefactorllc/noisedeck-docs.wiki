@@ -33,7 +33,7 @@ Enables or disables audio input. (Default is disabled)
 If you disable this, Noisedeck will not use the All-Seeing-Eye module and will never activate your camera. (Default is enabled)
 
 ### Sensitivity
-Sets the sensitivity for the audio input. This has not yet been implemented.
+Sets the sensitivity for the audio input. This has not yet been implemented. (Default will be 50%)
 
 ## Reset
 This button resets all of the settings to their default values.
