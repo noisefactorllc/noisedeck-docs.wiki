@@ -19,4 +19,4 @@ Caustic is a pro synth module that creates a colorful projection of light reflec
 
 This module has additional settings under the &#8803; menu.
 * Seed - sets or randomizes the seed that is used to randomize the noise
-* Wrap - if enabled, Noisedeck will try to make the edges of the image wrap around
+* Wrap - make Noisedeck try to make the edges of the image wrap around, if possible
