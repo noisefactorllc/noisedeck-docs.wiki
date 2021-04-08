@@ -18,4 +18,4 @@ The Distance Field pro synth module combines two loops of various shapes.
 
 This module has additional settings under the &#8803; menu.
 * Seed - sets or randomizes the seed that is used to randomize the noise
-* Wrap - make Noisedeck try to make the edges of the image wrap around, if possible
+* Wrap - make Noisedeck try to wrap the edges of the image around, if possible
