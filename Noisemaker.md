@@ -17,3 +17,7 @@ Mobile tip: "Bicubic" interp can run slow on less-powerful phones. If you run in
 * Loop Power - makes the looping function more or less intense
 * Hue Rotate - adjusts which colors Noisemaker uses
 * Hue Range - adjusts how many colors Noisemaker uses
+
+This module has additional settings under the &#8803; menu.
+* Seed - sets or randomizes the seed that is used to randomize the noise
+* Wrap - make Noisedeck try to wrap the edges of the image around, if possible
