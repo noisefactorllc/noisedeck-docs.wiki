@@ -13,3 +13,7 @@ This pro synth combines noise generation and kaleidoscope into a single module.
 * Noise Power - makes the noise loop more or less intense
 * Palette - selects the color scheme
 * Hue Rotate - modifies the colors of the chosen palette
+
+This module has additional settings under the &#8803; menu.
+* Seed - sets or randomizes the seed that is used to randomize the noise
+* Wrap - make Noisedeck try to wrap the edges of the image around, if possible
