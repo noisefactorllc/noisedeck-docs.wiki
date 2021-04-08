@@ -16,3 +16,7 @@ This post-processing module is another port of a Noisemaker preset. As the name 
 * Effect Width - sets the width of the effect filter
 * Intensity - adjusts the brightness and contrast of the output
 * Saturation - adjusts the saturation of the output
+
+This module has additional settings under the &#8803; menu.
+* Seed - sets or randomizes the seed that is used to randomize the noise
+* Wrap - make Noisedeck try to wrap the edges of the image around, if possible
