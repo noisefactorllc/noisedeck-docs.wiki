@@ -2,7 +2,7 @@
 
 The Bit Field pro synth module uses simple mathematical formulas to generate complex patterns. It was inspired by [this thread](https://twitter.com/aemkei/status/1378106731386040322) on Twitter.
 
-![Distance Field](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/distance-field.gif)
+![Distance Field](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/bit-field.gif)
 
 ## Settings
 
