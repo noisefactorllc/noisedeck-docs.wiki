@@ -2,7 +2,7 @@
 
 The Mangler post-processing module offers a number of bread-and-butter special effects for manipulating Noisedeck's mixed output.
 
-Tip: Twitter's GIF file size limit is 15 megs. The "posterize" settings can help you squeeze in under the limit.
+Tip: Twitter's GIF file size limit is 15 megs. The "posterize" effect can help you squeeze in under the limit.
 
 ![Mangler](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/mangler.gif)
 
