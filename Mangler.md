@@ -9,12 +9,12 @@ Tip: Twitter's GIF file size limit is 15 megs. The "posterize" settings can help
 ## Settings
 
 * Effect - selects an effect filter
-* Effect Width - sets the width of the effect filter
-* Pixelate - sets the size of the pixels for a pixelating effect
-* Posterize - reduces the number of colors used
-* Scanlines - sets the intensity of the scanline effect
+* Effect Amount - sets the range of the effect filter
+* Scale - makes the input larger or smaller
+* Rotate - rotates the input
+* Offset X - moves the horizontal center
+* Offset Y - moves the vertical center
+* Flip - flips the input horizontally and/or vertically
 * Invert - inverts or flips the color of the output
-* Hue Rotate - adjusts which colors Mangler uses
-* Hue Range - adjusts how many colors Mangler uses
 * Intensity - adjusts the brightness and contrast of the output
 * Saturation - adjusts the saturation of the output
