@@ -11,7 +11,9 @@ When enabled, this activates a second post-processing module. (Default is disabl
 
 ### Resolution
 You can set the width and height of your Noisedeck output here. You can choose one of the presets, or input your own custom resolution. 
-(Default is 720 x 720, minimum is 32 x 32 and maximum is 2048 x 2048)  
+(Default is 720 x 720, minimum is 8 x 8 and maximum is 2048 x 2048)  
+
+If you set the resolution to 64 or less in either direction, Noisedeck will scale the canvas view to fill the default area (720 x 720). This scaled view will not impact the PNG/GIF/MP4 output - it will still match the resolution you have set.  
 
 Please note that the video encoder requires even-numbered resolutions.
 
