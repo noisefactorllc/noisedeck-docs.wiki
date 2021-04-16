@@ -1,0 +1,16 @@
+# Shredder
+
+Shredder is a playful pro post-processing module that cuts the input into stylized strips.
+
+![Shredder](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/shredder.gif)
+
+## Settings
+
+* Direction - selects the direction of the strips
+* Noise - selects the interpolation, or shape of the strips
+* Shred - sets the shredding intensity
+* Scale - sets the strip size
+* Hue Rotate - adjusts which colors Shredder uses
+* Hue Range - adjusts how many colors Shredder uses
+* Aberration - sets the amount of aberration, or color fringing
+* Lens - sets the strength of the lens distortion
