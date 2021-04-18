@@ -6,6 +6,8 @@ The Video Feedback pro synth module reads in and manipulates the previous frame'
 
 Since Video Feedback is applied again and again as frames accumulate, a small change to any of these values can be significant.
 
+Likewise, mixer and post-processing settings become very sensitive when using the Video Feedback module. Finding the sweet spot for your composition may take more fiddling than usual. Make small changes!
+
 * Scale - makes the feedback zoom in or out across frames
 * Rotate - rotates the feedback across frames
 * Hue Rotate - nudges the hue across frames
