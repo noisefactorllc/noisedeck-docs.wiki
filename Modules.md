@@ -19,6 +19,7 @@
 * [Quadruple Tap](https://github.com/noisedeck/noisedeck-docs/wiki/Quadruple-Tap)
 * [The Blob](https://github.com/noisedeck/noisedeck-docs/wiki/The-Blob)
 * [Value Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Value-Noise) (pro)
+* [Video Feedback](https://github.com/noisedeck/noisedeck-docs/wiki/Video-Feedback) (pro)
 
 ## Mixer Modules
 * [Cloaking Device](https://github.com/noisedeck/noisedeck-docs/wiki/Cloaking-Device) (pro)  
