@@ -1,11 +1,11 @@
 # Aberration
 
-Aberration is a pro post-processing module that provides advanced aberration options.
+Aberration is a pro post-processing module that provides advanced color fringing options.
 
 ## Settings
 
 * Mode - selects the type of aberration
-* Aberration - sets the amount of aberration, or color fringing
+* Aberration - sets the amount of aberration
 * Blend Mode - control how the aberration effect is blended with the input
 * Modulate - automatically rotate the hue over time
 * Hue Rotate - adjusts which colors Aberration uses
