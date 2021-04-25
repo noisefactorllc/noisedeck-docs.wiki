@@ -2,6 +2,8 @@
 
 The Video Feedback pro synth module reads in and manipulates the previous frame's output. This effect accumulates over time, creating an "echoing" series of frames which can be used for zoom or blur type effects.
 
+![Video Feedback](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/video-feedback.gif)
+
 ## Settings
 
 Since Video Feedback is applied again and again as frames accumulate, a small change to any of these values can be significant.
