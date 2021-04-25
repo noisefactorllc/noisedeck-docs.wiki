@@ -28,7 +28,7 @@
 * [Mingler](https://github.com/noisedeck/noisedeck-docs/wiki/Mingler)  
 
 ## Post-Processing Modules
-* [Aberration](https://github.com/noisedeck/noisedeck-docs/wiki/Aberration)
+* [Aberration](https://github.com/noisedeck/noisedeck-docs/wiki/Aberration) (pro)
 * [Cell Refract](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Refract)
 * [Color Lab](https://github.com/noisedeck/noisedeck-docs/wiki/Color-Lab) (pro)
 * [Framed](https://github.com/noisedeck/noisedeck-docs/wiki/Framed) (pro)  
