@@ -2,6 +2,8 @@
 
 Aberration is a pro post-processing module that provides advanced color fringing options.
 
+![Aberration](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/aberration.gif)
+
 ## Settings
 
 * Mode - selects the type of aberration
