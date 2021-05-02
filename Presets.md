@@ -18,4 +18,4 @@ You can also delete presets by selecting one with the dropdown menu, toggling th
 
 You can save presets by using the ★ button on the global controls to open the preset saving menu. Presets are given a randomized name by default - feel free to edit this to something more meaningful to you. If a preset already exists with the name you have chosen, you'll need to check the 'confirm overwrite' checkbox in order to save it. Click 'save' when you're finished to save the new preset.
 
-You can share settings and presets by using the 'copy url' button (and also with the 'share url' button, if the Web Share API is supported by your device/browser). Sharing will copy a very long URL containing an encoded version of the settings as you currently see them, with the limitations mentioned above.
+You can share settings and presets by using the 'copy url' button (and also with the 'share url' button, which appears if the Web Share API is supported by your device/browser). Using one of these buttons copies a preset URL for you to share. Visiting a preset URL will load its settings into Noisedeck, allowing you to recreate or share compositions.
