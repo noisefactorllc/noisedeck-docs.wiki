@@ -13,6 +13,9 @@ Noisedeck has three types of [controls](https://github.com/noisedeck/noisedeck-d
 * Per-module - these controls are on the title bar of each module and affect only that module
 * Per-setting - these controls are next to the individual module settings and affect only that setting
 
+## Presets
+Noisedeck has the ability to save and load [presets](https://github.com/noisedeck/noisedeck-docs/wiki/Presets). 
+
 ## Settings
 Pro users are able to customize Noisedeck with a variety of [settings](https://github.com/noisedeck/noisedeck-docs/wiki/Settings), including the resolution of the output, the length and framerate of recorded animations, and the enabling and disabling of features.
 
