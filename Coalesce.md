@@ -14,3 +14,7 @@ Alpha blend mode is a special mode meant to be used with modules with transparen
 
 For the mix setting, a value of -100 outputs 100% noise a.  
 A value of 100 outputs 100% noise b, and a value of 0 outputs a mix of 50% of each noise.
+
+## Cloaking Device (Pro)
+
+The former Cloaking Device module has been integrated into Coalesce as the "Cloak" blend mode.
