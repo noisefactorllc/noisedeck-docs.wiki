@@ -9,7 +9,7 @@ The Value Noise pro synth module creates noise similar to the Noisemaker module.
 * Horiz Scale - makes the noise more or less stretched horizontally
 * Vert Scale - makes the noise more or less stretched vertically
 * Ridges - enables or disables a sharper edge to the noise
-* Interp - selects the "interpolation", or shape of the noise
+* Blend - selects the "interpolation", or shape of the noise
 * Refract - adjusts how shiny or glassy the noise is
 * Speed - adjusts the animation speed
 * Hue Rotate - adjusts which colors Value Noise uses
