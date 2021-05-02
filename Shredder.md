@@ -7,7 +7,7 @@ Shredder is a playful pro post-processing module that cuts the input into styliz
 ## Settings
 
 * Direction - selects the direction of the strips
-* Noise - selects the interpolation, or shape of the strips
+* Blend - selects the interpolation, or shape of the strips
 * Shred - sets the shredding intensity
 * Scale - sets the strip size
 * Hue Rotate - adjusts which colors Shredder uses
