@@ -7,6 +7,7 @@
 * [Cell Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Noise)
 * [Caustic](https://github.com/noisedeck/noisedeck-docs/wiki/Caustic) (pro)
 * [Distance Field](https://github.com/noisedeck/noisedeck-docs/wiki/Distance-Field) (pro)
+* [Feedback Synth](https://github.com/noisedeck/noisedeck-docs/wiki/Feedback-Synth) (pro)
 * [GIF Buddy](https://github.com/noisedeck/noisedeck-docs/wiki/GIF-Buddy) (pro)
 * [Glypho](https://github.com/noisedeck/noisedeck-docs/wiki/Glypho)
 * [Haywire](https://github.com/noisedeck/noisedeck-docs/wiki/Haywire)
@@ -19,7 +20,6 @@
 * [Quadruple Tap](https://github.com/noisedeck/noisedeck-docs/wiki/Quadruple-Tap)
 * [The Blob](https://github.com/noisedeck/noisedeck-docs/wiki/The-Blob)
 * [Value Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Value-Noise) (pro)
-* [Video Feedback](https://github.com/noisedeck/noisedeck-docs/wiki/Video-Feedback) (pro)
 
 ## Mixer Modules
 * [Cloaking Device](https://github.com/noisedeck/noisedeck-docs/wiki/Cloaking-Device) (pro)  
