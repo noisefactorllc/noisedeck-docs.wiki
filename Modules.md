@@ -4,8 +4,8 @@
 * [All Seeing Eye](https://github.com/noisedeck/noisedeck-docs/wiki/All-Seeing-Eye) (pro)
 * [Bit Field](https://github.com/noisedeck/noisedeck-docs/wiki/Bit-Field) (pro)
 * [Bit Mask](https://github.com/noisedeck/noisedeck-docs/wiki/Bit-Mask) (pro)
-* [Cell Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Noise)
 * [Caustic](https://github.com/noisedeck/noisedeck-docs/wiki/Caustic) (pro)
+* [Cell Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Noise)
 * [Distance Field](https://github.com/noisedeck/noisedeck-docs/wiki/Distance-Field) (pro)
 * [Feedback Synth](https://github.com/noisedeck/noisedeck-docs/wiki/Feedback-Synth) (pro)
 * [GIF Buddy](https://github.com/noisedeck/noisedeck-docs/wiki/GIF-Buddy) (pro)
@@ -23,6 +23,7 @@
 
 ## Mixer Modules
 * [Coalesce](https://github.com/noisedeck/noisedeck-docs/wiki/Coalesce)
+* [Feedback Mixer](https://github.com/noisedeck/noisedeck-docs/wiki/Feedback-Mixer) (pro)
 * [Magic Mashup](https://github.com/noisedeck/noisedeck-docs/wiki/Magic-Mashup) (pro)
 * [Mingler](https://github.com/noisedeck/noisedeck-docs/wiki/Mingler)  
 
@@ -30,6 +31,7 @@
 * [Aberration](https://github.com/noisedeck/noisedeck-docs/wiki/Aberration) (pro)
 * [Cell Refract](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Refract)
 * [Color Lab](https://github.com/noisedeck/noisedeck-docs/wiki/Color-Lab) (pro)
+* [Feedback Post](https://github.com/noisedeck/noisedeck-docs/wiki/Feedback-Post) (pro)
 * [Framed](https://github.com/noisedeck/noisedeck-docs/wiki/Framed) (pro)  
 * [Glitchin Out](https://github.com/noisedeck/noisedeck-docs/wiki/Glitchin-Out)
 * [Kaleido](https://github.com/noisedeck/noisedeck-docs/wiki/Kaleido)
