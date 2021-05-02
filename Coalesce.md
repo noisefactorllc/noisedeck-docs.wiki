@@ -9,8 +9,8 @@ Alpha blend mode is a special mode meant to be used with modules with transparen
 ## Settings
 * Mode - selects the blend mode
 * Mix - mixes noise A with noise B
-* Refract A to B (Pro only) - Displaces noise A by B's brightness
-* Refract B to A (Pro only) - Displaces noise B by A's brightness
+* Refract A to B (Pro only) - displaces noise A by B's brightness
+* Refract B to A (Pro only) - displaces noise B by A's brightness
 
 For the mix setting, a value of -100 outputs 100% noise a.  
 A value of 100 outputs 100% noise b, and a value of 0 outputs a mix of 50% of each noise.
