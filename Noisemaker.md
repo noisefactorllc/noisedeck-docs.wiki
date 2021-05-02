@@ -4,13 +4,13 @@ The Noisemaker synth module is a mini version of the algorithm powering [Noisema
 
 Tip: Try adjusting the "scale" and/or "loop scale" settings if you find the noise to be too noisy.
 
-Mobile tip: "Bicubic" interp can run slow on less-powerful phones. If you run into this, try switching to "budget" or "cosine".
+Mobile tip: "Bicubic" blending can run slow on less-powerful phones. If you run into this, try switching to "budget" or "cosine".
 
 ![Noisemaker](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/noisemaker.gif)
 
 ## Settings
 * Scale - makes the noise larger or smaller
-* Interp - selects the "interpolation", or shape of the noise
+* Blend - selects the "interpolation", or shape of the noise
 * Refract - adjusts how shiny or glassy the noise is
 * Loop Offset - selects the function that modifies the noise and causes the animation to loop
 * Loop Scale - makes the looping function larger or smaller
