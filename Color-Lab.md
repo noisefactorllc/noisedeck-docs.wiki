@@ -8,7 +8,7 @@ Color Lab is a pro post-processing module that makes fun, bold color adjustments
 * Color Mode - selects the color mode to use
 * Posterize - reduces the number of colors used
 * Palette - selects the palette to use, if the color mode is set to palette
-* Palette Rot - turns on or off palette rotation
+* Dither - selects an optional dithering pattern
 * Hue Rotate - adjusts which colors Color Lab uses
 * Hue Range - adjusts how many colors Color Lab uses
 * Saturation - adjusts the saturation of the output
