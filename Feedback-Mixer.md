@@ -2,7 +2,7 @@
 
 The Feedback Mixer pro mixer module reads in and manipulates the previous frame's output. This effect accumulates over time, creating an "echoing" series of frames which can be used for zoom or blur type effects.
 
-![Video Feedback](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/video-feedback.gif)
+![Feedback Mixer](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/video-feedback.gif)
 
 ## Settings
 
