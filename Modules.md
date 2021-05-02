@@ -23,6 +23,7 @@
 
 ## Mixer Modules
 * [Coalesce](https://github.com/noisedeck/noisedeck-docs/wiki/Coalesce)
+* [Coalesce Pro](https://github.com/noisedeck/noisedeck-docs/wiki/Coalesce-Pro) (pro)
 * [Feedback Mixer](https://github.com/noisedeck/noisedeck-docs/wiki/Feedback-Mixer) (pro)
 * [Magic Mashup](https://github.com/noisedeck/noisedeck-docs/wiki/Magic-Mashup) (pro)
 * [Mingler](https://github.com/noisedeck/noisedeck-docs/wiki/Mingler)  
