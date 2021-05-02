@@ -6,18 +6,15 @@
 
 ▶ and ⏸ Play or pause animation. Pausing is useful if you want to save a still image.
 
-🖼 Save current canvas as a PNG
+💾 Save as PNG, GIF, or MP4. Recording type can be selected via your settings ⚙
 
-📽 Save current canvas as an animated GIF. Button will be red while actively recording.
+📖 Load a saved preset
 
-🎞 Save current canvas as an MP4 video (pro). Button will be red while actively recording.
+★ Save current settings as a preset
 
-❓ View about page, which contains links to credits and our policies
+🛈 View about page, which contains links to credits and our policies
 
 ⚙ Configure your settings (pro)
-
-➡ Sign out of your Noisedeck Pro account (pro)
-
 
 ## Per-Module Controls
 
@@ -25,9 +22,9 @@
 
 📌 Pin or unpin this module. Pinned modules are "sticky" and will not be randomized to a different module. Their settings WILL be randomized, though.
 
-🔒 Lock or unlock this module. Locked modules will not be randomized.
-
 🎲 Randomize settings for this module only
+
+🔒 Lock or unlock this module. Locked modules will not be randomized.
 
 🔁 Reset this module to the default values. Settings that are locked will not be reset.
 
