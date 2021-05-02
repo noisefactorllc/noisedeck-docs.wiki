@@ -10,12 +10,12 @@ Some things to be aware of:
 
 ## Loading Presets
 
-You can load saved presets by using the 📖 button on the global controls. Select a preset using the preset dropdown menu and click the 'load' button. 
+You can load saved presets by using the 📖 button on the global controls to open the preset loading menu. Select a preset using the preset dropdown menu and click the 'load' button. 
 
 You can also delete presets by selecting one with the dropdown menu, toggling the 'confirm delete' checkbox, and clicking 'delete'. Please note that the preset defaults that come with Noisedeck cannot be deleted.
 
 ## Saving Presets
 
-You can save presets by using the ★ button on the global controls. Presets are given a randomized name by default - feel free to edit this to something more meaningful to you. If a preset already exists with the name you have chosen, you'll need to check the 'confirm overwrite' checkbox in order to save it. Click 'save' when you're finished to save the new preset.
+You can save presets by using the ★ button on the global controls to open the preset saving menu. Presets are given a randomized name by default - feel free to edit this to something more meaningful to you. If a preset already exists with the name you have chosen, you'll need to check the 'confirm overwrite' checkbox in order to save it. Click 'save' when you're finished to save the new preset.
 
 You can share settings and presets by using the 'copy url' button (and also with the 'share url' button, if the Web Share API is supported by your device/browser). Sharing will copy a very long URL containing an encoded version of the settings as you currently see them, with the limitations mentioned above.
