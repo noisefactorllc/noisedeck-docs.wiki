@@ -2,7 +2,7 @@
 
 The Feedback Post pro post-processing module reads in and manipulates the previous frame's output. This effect accumulates over time, creating an "echoing" series of frames which can be used for zoom or blur type effects.
 
-![Kaleido-Synth](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/kaleido-synth.gif)
+![Feedback Post](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/video-feedback.gif)
 
 ## Settings
 
