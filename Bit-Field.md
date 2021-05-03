@@ -9,7 +9,7 @@ The Bit Field pro synth module uses simple mathematical formulas to generate com
 * Formula - selects the mathematical formula to be used
 * Mod - smaller numbers increase the complexity of the formula's output
 * Colors - choose the color scheme to be used
-* Noise - choose the noise type used for animation
+* Blend - choose the noise type used for animation
 * Scale - zoom in or out
 * Rotation - rotate the output
 * Offset - pan the output
