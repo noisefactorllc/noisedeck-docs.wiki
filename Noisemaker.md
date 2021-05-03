@@ -4,7 +4,7 @@ The Noisemaker synth module is a mini version of the algorithm powering [Noisema
 
 Tip: Try adjusting the "scale" and/or "loop scale" settings if you find the noise to be too noisy.
 
-Mobile tip: "Bicubic" blending can run slow on less-powerful phones. If you run into this, try switching to one of the other modes.
+Mobile tip: "Bicubic" blending can run slow on less-powerful devices. If you run into this, try switching to one of the other modes.
 
 ![Noisemaker](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/noisemaker.gif)
 
