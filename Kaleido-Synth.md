@@ -8,7 +8,7 @@ This pro synth combines noise generation and kaleidoscope into a single module.
 * Sides - sets the number of sides for the kaleidoscope
 * Power - sets the intensity of the looping function
 * Shape - selects the shape of the center of the kaleidoscope
-* Interp - selects the "interpolation", or shape of the noise
+* Blend - selects the "interpolation", or shape of the noise
 * Noise Scale - makes the noise larger or smaller
 * Noise Power - makes the noise loop more or less intense
 * Palette - selects the color scheme
