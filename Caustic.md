@@ -7,7 +7,7 @@ Caustic is a pro synth module that creates a colorful projection of light reflec
 ## Settings
 
 * Scale - makes the noise larger or smaller
-* Interp - selects the "interpolation", or shape of the noise
+* Blend - selects the "interpolation", or shape of the noise
 * Refract - adjusts how shiny or glassy the noise is
 * Speed - adjusts the animation speed
 * Hue Rotate - adjusts which colors Caustic uses
