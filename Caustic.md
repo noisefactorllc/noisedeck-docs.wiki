@@ -2,6 +2,8 @@
 
 Caustic is a pro synth module that creates a colorful projection of light reflected by noise.
 
+Performance tip: "Bicubic" blending can run slow on less-powerful devices. If you run into this, try switching to one of the other modes.
+
 ![Caustic](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/caustic.gif)
 
 ## Settings
