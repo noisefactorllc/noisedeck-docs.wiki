@@ -22,7 +22,7 @@ Noisedeck uses or is inspired by code from the following sources:
 * [ranjs](https://github.com/synesenom/ran) by Enys Mones
 * [simplexNoise.js](https://github.com/blindman67/SimplexNoiseJS) by Mark Spronck
 * [The Book of Shaders](https://thebookofshaders.com/) by Patricio Gonzalez Vivo and Jen Lowe
-* [Wagner](https://github.com/spite/Wagner)by Jaume Sanchez
+* [Wagner](https://github.com/spite/Wagner) by Jaume Sanchez
 
 ## Fonts
 * [Jura](https://fonts.google.com/specimen/Jura?preview.text_type=custom#about) by Daniel Johnson and Cyreal
