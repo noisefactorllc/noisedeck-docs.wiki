@@ -14,7 +14,7 @@ Please join our [discussion forum](https://github.com/noisedeck/noisedeck-docs/d
 Besides the discussion forum, we can be reached on [Twitter](https://twitter.com/noisedeck) or by [email](mailto:noisedeck.art@gmail.com).
 
 ## Legal Notices
-Please read our [License](https://github.com/noisedeck/noisedeck-docs/wiki/License), [Terms of Service](https://github.com/noisedeck/noisedeck-docs/blob/main/docs/Noisedeck-TOS.pdf), and [Privacy Policy](https://github.com/noisedeck/noisedeck-docs/blob/main/docs/Noisedeck-PrivacyStatement.pdf)
+Please read our [License](https://github.com/noisedeck/noisedeck-docs/wiki/License), [Terms of Service](https://github.com/noisedeck/noisedeck-docs/blob/main/docs/Noisedeck-TOS.pdf), and [Privacy Policy](https://github.com/noisedeck/noisedeck-docs/blob/main/docs/Noisedeck-PrivacyStatement.pdf).
 
 ## Credits
 [Credits and Attributions](https://github.com/noisedeck/noisedeck-docs/wiki/Credits)
