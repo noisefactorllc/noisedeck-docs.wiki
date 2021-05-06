@@ -13,7 +13,9 @@ Please join our [discussion forum](https://github.com/noisedeck/noisedeck-docs/d
 ## Contacting Us
 Besides the discussion forum, we can be reached on [Twitter](https://twitter.com/noisedeck) or by [email](mailto:noisedeck.art@gmail.com).
 
-## License
+## Legal Notices
+Please read our [License](https://github.com/noisedeck/noisedeck-docs/wiki/License), [Terms of Service](), and [Privacy Policy]()
+
 You may use the free version of Noisedeck, including selling the artwork you generate, not to exceed gross total lifetime revenue of USD $25,000. If your gross total lifetime revenue from Noisedeck projects exceeds USD $25,000, you must obtain a pro license.
 
 Please do not remove or obscure the noisedeck.app watermark in the free version.
