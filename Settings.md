@@ -5,7 +5,7 @@ Settings are a Pro feature that is accessible from the ⚙ on the main control b
 ## General
 
 ### 2 Post Modules
-When enabled, this activates a second post-processing module. (Default is disabled)
+When enabled, this activates a second post-processing module. When loading a preset that uses both post-processing modules, this option will be enabled. (Default is disabled)
 
 ## Output
 
@@ -24,7 +24,7 @@ This is the recording length of the GIF or video. (Default 1.5 seconds, minimum 
 This is the frames per second of the GIF or video. (Default is 20, minimum is 15 and maximum is 60)
 
 ### Recording Type
-Set the output of the main record function to PNG, GIF, or MP4.
+Set the output of the main record function to PNG, GIF, or MP4. (Default is PNG)
 
 ### Show Watermark
 You can choose to enable or disable the Noisedeck watermark. (Default is disabled)
@@ -35,10 +35,10 @@ You can choose to enable or disable the Noisedeck watermark. (Default is disable
 Enables or disables audio input. (Default is disabled)
 
 ### Camera
-If you disable this, Noisedeck will not use the All-Seeing-Eye module and will never activate your camera. (Default is enabled)
+If you disable this, Noisedeck will hide the All-Seeing-Eye module. If you load a preset using All-Seeing-Eye, this option will be enabled. (Default is disabled)
 
 ### Sensitivity
-Sets the sensitivity for the audio input. This has not yet been implemented. (Default will be 50%)
+Sets the sensitivity for the audio input. (Default will be 50%)
 
 ## Reset
 This button resets all of the settings to their default values.
