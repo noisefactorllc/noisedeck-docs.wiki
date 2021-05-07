@@ -26,4 +26,4 @@ Noisedeck has three types of [modules](https://github.com/noisedeck/noisedeck-do
 * Post-processing - these apply effects to the mixed inputs
 
 ## Audio
-Audio input is in early beta for Noisedeck! [Noisedeck Audio](https://github.com/noisedeck/noisedeck-docs/wiki/Audio)
+[Audio input](https://github.com/noisedeck/noisedeck-docs/wiki/Audio) is in early beta.
