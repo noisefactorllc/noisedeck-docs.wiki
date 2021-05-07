@@ -24,3 +24,6 @@ Noisedeck has three types of [modules](https://github.com/noisedeck/noisedeck-do
 * Synthesizers or synths - these are the noise inputs
 * Mixers - these combine the two noise inputs
 * Post-processing - these apply effects to the mixed inputs
+
+## Audio
+Audio input is in early beta for Noisedeck! [Noisedeck Audio](https://github.com/noisedeck/noisedeck-docs/wiki/Audio)
