@@ -14,3 +14,8 @@ Aberration is a pro post-processing module that provides advanced color fringing
 * Hue Range - adjusts how many colors Aberration uses
 * Intensity - control the intensity of the aberration effect
 * Saturation - adjusts the saturation of the input
+
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+* Seed - sets the seed that is used to randomize the noise
