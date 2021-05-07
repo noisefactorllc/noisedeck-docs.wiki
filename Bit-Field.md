@@ -14,3 +14,8 @@ The Bit Field pro synth module uses simple mathematical formulas to generate com
 * Rotation - rotate the output
 * Offset - pan the output
 * Speed - selects the speed of the animation
+
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+* Motion Blur - blends the noise with previous frame, causing a blur effect
