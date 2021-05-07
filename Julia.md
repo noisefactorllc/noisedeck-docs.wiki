@@ -18,3 +18,7 @@ Tip: Turn the speed way down when zoomed in.
 * Center X - moves the horizontal center
 * Center Y - moves the vertical center
 
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+* Motion Blur - blends the noise with previous frame, causing a blur effect
