@@ -16,5 +16,5 @@ A value of 100 outputs 100% noise b, and a value of 0 outputs a mix of 50% of ea
 ## Additional Settings
 
 This module has additional settings under the &#8803; menu.
-* Seed - sets or randomizes the seed that is used to randomize the noise
-* Wrap - if enabled, Noisedeck will try to make the edges of the image wrap around
+* Seed - sets the seed that is used to randomize the noise
+* Wrap - make Noisedeck try to wrap the edges of the image around, if possible
