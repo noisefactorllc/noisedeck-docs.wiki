@@ -20,5 +20,6 @@ Performance tip: "Bicubic" blending can run slow on less-powerful devices. If yo
 ## Additional Settings
 
 This module has additional settings under the &#8803; menu.
-* Seed - sets or randomizes the seed that is used to randomize the noise
+* Seed - sets the seed that is used to randomize the noise
+* Motion Blur - blends the noise with previous frame, causing a blur effect
 * Wrap - make Noisedeck try to wrap the edges of the image around, if possible
