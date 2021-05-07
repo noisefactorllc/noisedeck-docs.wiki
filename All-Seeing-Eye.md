@@ -12,3 +12,8 @@ Please note that Noisedeck is a client-side app and we don't have access to your
 * Offset X - moves the image horizontally
 * Offset Y - moves the image vertically
 * Position - snaps the image to the specified location
+
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+* Motion Blur - blends the noise with previous frame, causing a blur effect
