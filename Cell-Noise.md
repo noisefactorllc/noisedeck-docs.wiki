@@ -13,6 +13,7 @@ The Cell Noise synth module has delightful repeating cells of various shapes.
 * Loop Scale - makes the looping function larger or smaller
 * Loop Power - makes the looping function more or less intense
 
- 
- 
- 
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+* Motion Blur - blends the noise with previous frame, causing a blur effect
