@@ -23,6 +23,9 @@ This is the recording length of the GIF or video. (Default 1.5 seconds, minimum 
 ### Framerate
 This is the frames per second of the GIF or video. (Default is 20, minimum is 15 and maximum is 60)
 
+### Recording Type
+Set the output of the main record function to PNG, GIF, or MP4.
+
 ### Show Watermark
 You can choose to enable or disable the Noisedeck watermark. (Default is disabled)
 
