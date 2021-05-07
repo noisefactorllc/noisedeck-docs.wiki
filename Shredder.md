@@ -14,3 +14,8 @@ Shredder is a playful pro post-processing module that cuts the input into styliz
 * Hue Range - adjusts how many colors Shredder uses
 * Aberration - sets the amount of aberration, or color fringing
 * Lens - sets the strength of the lens distortion
+
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+* Seed - sets the seed that is used to randomize the noise
