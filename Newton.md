@@ -13,3 +13,8 @@ Explore the beautiful Newton fractal with this synth module.
 * Symmetry - adjusts how many "arms" the fractal has
 * Center X - moves the horizontal center
 * Center Y - moves the vertical center
+
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+* Motion Blur - blends the noise with previous frame, causing a blur effect
