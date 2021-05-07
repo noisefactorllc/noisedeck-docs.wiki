@@ -14,3 +14,9 @@ The Bit Mask pro synth module creates simple procedural bitmap patterns.
 * Hue Variants - how much color variation per-tile
 * Hue Rotate - rotate the color palette
 * Hue Range - how much color variation for everything
+
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+* Seed - sets the seed that is used to randomize the noise
+* Motion Blur - blends the noise with previous frame, causing a blur effect
