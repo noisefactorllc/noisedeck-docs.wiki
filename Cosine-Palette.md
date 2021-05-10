@@ -2,7 +2,7 @@
 
 Cosine Palette is a post-processing module that applies a procedural color palette. See [http://dev.thi.ng/gradients/](http://dev.thi.ng/gradients/) for an illustration of how this works.
 
-![Cosine Palette](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/cosine-palette.gif)
+![Cosine Palette](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/cosine-palette.png)
 
 ## Settings
 * Offset R - sets the offset of the red channel
