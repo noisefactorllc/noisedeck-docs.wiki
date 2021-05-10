@@ -32,6 +32,7 @@
 * [Aberration](https://github.com/noisedeck/noisedeck-docs/wiki/Aberration) (pro)
 * [Cell Refract](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Refract)
 * [Color Lab](https://github.com/noisedeck/noisedeck-docs/wiki/Color-Lab) (pro)
+* [Cosine Palette](https://github.com/noisedeck/noisedeck-docs/wiki/Color-Lab)
 * [Feedback Post](https://github.com/noisedeck/noisedeck-docs/wiki/Feedback-Post) (pro)
 * [Framed](https://github.com/noisedeck/noisedeck-docs/wiki/Framed) (pro)  
 * [Glitchin Out](https://github.com/noisedeck/noisedeck-docs/wiki/Glitchin-Out)
