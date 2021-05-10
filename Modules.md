@@ -14,6 +14,7 @@
 * [Julia](https://github.com/noisedeck/noisedeck-docs/wiki/Julia)
 * [Kaleido-Synth](https://github.com/noisedeck/noisedeck-docs/wiki/Kaleido-Synth) (pro)
 * [Moodscape](https://github.com/noisedeck/noisedeck-docs/wiki/Moodscape) (pro)
+* [Multires Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Multires-Noise) (pro)
 * [Newton](https://github.com/noisedeck/noisedeck-docs/wiki/Newton)
 * [Noisemaker](https://github.com/noisedeck/noisedeck-docs/wiki/Noisemaker)
 * [Pixy](https://github.com/noisedeck/noisedeck-docs/wiki/Pixy)
