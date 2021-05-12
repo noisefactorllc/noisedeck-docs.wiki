@@ -7,6 +7,9 @@ Settings are a Pro feature that is accessible from the ⚙ on the main control b
 ### 2 Post Modules
 When enabled, this activates a second post-processing module. When loading a preset that uses both post-processing modules, this option will be enabled. (Default is disabled)
 
+### Hide Modules
+Select a list of modules you wish to be hidden. These modules will not appear in the select dropdowns and will not be randomized to. Please note that loading a preset that uses a hidden module will override your preference. This list replaces the previous "Allow Cam" toggle - if you wish to disable the camera, just add the All Seeing Eye module to your list of hidden modules.
+
 ## Output
 
 ### Resolution
