@@ -15,3 +15,8 @@ Cosine Palette is a post-processing module that applies a procedural color palet
 * Amp G - sets the amplitude of the green channel
 * Amp B - sets the amplitude of the blue channel
 * Repeat - sets the number of times the palette repeats
+
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+* Cycle Colors - turns on or off cycling of the color palette
