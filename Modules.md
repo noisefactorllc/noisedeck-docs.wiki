@@ -2,7 +2,7 @@
 
 ## Synth Modules
 * [All Seeing Eye](https://github.com/noisedeck/noisedeck-docs/wiki/All-Seeing-Eye) (pro)
-* [Bit Field](https://github.com/noisedeck/noisedeck-docs/wiki/Bit-Field) (pro)
+* [Bit Field](https://github.com/noisedeck/noisedeck-docs/wiki/Bit-Field)  
 * [Bit Mask](https://github.com/noisedeck/noisedeck-docs/wiki/Bit-Mask) (pro)
 * [Caustic](https://github.com/noisedeck/noisedeck-docs/wiki/Caustic) (pro)
 * [Cell Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Noise)
