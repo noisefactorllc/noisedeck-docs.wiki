@@ -1,6 +1,6 @@
 # Bit Field
 
-The Bit Field pro synth module uses simple mathematical formulas to generate complex patterns. It was inspired by [this thread](https://twitter.com/aemkei/status/1378106731386040322) on Twitter.
+The Bit Field synth module uses simple mathematical formulas to generate complex patterns. It was inspired by [this thread](https://twitter.com/aemkei/status/1378106731386040322) on Twitter.
 
 ![Bit Field](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/bit-field.gif)
 
