@@ -1,7 +1,7 @@
 # Modules
 
 ## Synth Modules
-* [All Seeing Eye](https://github.com/noisedeck/noisedeck-docs/wiki/All-Seeing-Eye) (pro)
+* [All Seeing Eye](https://github.com/noisedeck/noisedeck-docs/wiki/All-Seeing-Eye) 
 * [Bit Field](https://github.com/noisedeck/noisedeck-docs/wiki/Bit-Field)  
 * [Bit Mask](https://github.com/noisedeck/noisedeck-docs/wiki/Bit-Mask) (pro)
 * [Caustic](https://github.com/noisedeck/noisedeck-docs/wiki/Caustic) (pro)
