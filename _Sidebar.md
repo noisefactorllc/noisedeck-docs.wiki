@@ -1,5 +1,6 @@
 [Home](https://github.com/noisedeck/noisedeck-public/wiki)  
 [Noisedeck Overview](https://github.com/noisedeck/noisedeck-public/wiki/Noisedeck-Overview)  
 [Noisedeck Controls](https://github.com/noisedeck/noisedeck-public/wiki/Controls)  
+[Noisedeck Presets](https://github.com/noisedeck/noisedeck-public/wiki/Presets)  
 [Noisedeck Settings](https://github.com/noisedeck/noisedeck-public/wiki/Settings)  
 [Noisedeck Modules](https://github.com/noisedeck/noisedeck-public/wiki/Modules)  
