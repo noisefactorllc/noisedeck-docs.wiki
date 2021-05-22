@@ -12,7 +12,9 @@ Some things to be aware of:
 
 You can load saved presets by using the 📖 button on the global controls to open the preset loading menu. Select a preset using the preset dropdown menu and click the 'load' button. 
 
-You can also delete presets by selecting one with the dropdown menu, toggling the 'confirm delete' checkbox, and clicking 'delete'. Please note that the preset defaults that come with Noisedeck cannot be deleted.
+The small 🎲 button will select a random preset.
+
+You can delete presets by selecting one with the dropdown menu, toggling the 'confirm delete' checkbox, and clicking 'delete'. Please note that the preset defaults that come with Noisedeck cannot be deleted.
 
 ## Saving Presets
 
