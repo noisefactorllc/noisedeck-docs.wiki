@@ -2,6 +2,8 @@
 
 This pro synth allows you to write your own shader code! If you're not familiar with shaders, [https://thebookofshaders.com/](https://thebookofshaders.com/) is a great place to start.
 
+![Live-Code](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/live-code.gif)
+
 You can use these built-in uniforms:
 
 * time - a float value for time
@@ -12,8 +14,6 @@ After editing your shader code, use the green Run button to update the module. I
 If you get really stuck, you can load a preset or reset the module.
 
 Once you get your code in a good place, you can save the shader as a preset.
-
-![Live-Code](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/live-code.gif)
 
 ## Settings
 * Load Preset - Loads a shader preset
