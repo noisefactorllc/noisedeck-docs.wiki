@@ -18,7 +18,7 @@ Once you get your code in a good place, you can save the shader as a preset.
 ## Settings
 * Load Preset - Loads a shader preset
 * Save Preset - Saves the current code as a preset with the specified name
-* Editor - Toggles visibility of the code editor
+* Code - Toggles visibility of the code editor
 
 ## Additional Settings
 
