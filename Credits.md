@@ -25,6 +25,6 @@ Noisedeck uses or is inspired by code from the following sources:
 * [Wagner](https://github.com/spite/Wagner) by Jaume Sanchez
 
 ## Fonts and Style
-* [Components AI/](https://components.ai/)
+* [Components AI](https://components.ai/)
 * [Jura](https://fonts.google.com/specimen/Jura?preview.text_type=custom#about) by Daniel Johnson and Cyreal
 * [Material Design Icons](https://github.com/google/material-design-icons) by Google
