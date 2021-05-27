@@ -24,6 +24,7 @@ Noisedeck uses or is inspired by code from the following sources:
 * [The Book of Shaders](https://thebookofshaders.com/) by Patricio Gonzalez Vivo and Jen Lowe
 * [Wagner](https://github.com/spite/Wagner) by Jaume Sanchez
 
-## Fonts
+## Fonts and Style
+* [https://components.ai/](https://components.ai/)
 * [Jura](https://fonts.google.com/specimen/Jura?preview.text_type=custom#about) by Daniel Johnson and Cyreal
 * [Material Design Icons](https://github.com/google/material-design-icons) by Google
