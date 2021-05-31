@@ -20,6 +20,10 @@
 
 &#8803; Toggles a menu of additional settings for such things as random seeds and/or seamless wrapping. Not all modules have these features.
 
+❓ View the documentation for this module  
+
+⑂ Clone this module (copy its settings to another module)  
+
 📌 Pin or unpin this module. Pinned modules are "sticky" and will not be randomized to a different module. Their settings WILL be randomized, though.
 
 🎲 Randomize settings for this module only
