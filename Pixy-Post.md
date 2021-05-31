@@ -2,7 +2,7 @@
 
 The Pixy Post pro post module enables you to add your own images as overlays to your creations.
 
-![Pixy-Post](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/pixy-post.png)
+![Pixy-Post](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/pixy-post.gif)
 
 ## Settings
 * Image File - loads the image into Noisedeck on your device
