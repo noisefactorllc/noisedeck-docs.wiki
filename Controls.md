@@ -28,8 +28,6 @@
 
 🎲 Randomize settings for this module only
 
-🔒 Lock or unlock this module. Locked modules will not be randomized.
-
 🔁 Reset this module to the default values. Settings that are locked will not be reset.
 
 ## Per-Setting Controls
