@@ -11,7 +11,7 @@
 * [Glypho](https://github.com/noisedeck/noisedeck-docs/wiki/Glypho)
 * [Haywire](https://github.com/noisedeck/noisedeck-docs/wiki/Haywire)
 * [Julia](https://github.com/noisedeck/noisedeck-docs/wiki/Julia)
-* [Kaleido-Synth](https://github.com/noisedeck/noisedeck-docs/wiki/Kaleido-Synth) (pro)
+* [Kaleido Synth](https://github.com/noisedeck/noisedeck-docs/wiki/Kaleido-Synth) (pro)
 * [Live Code](https://github.com/noisedeck/noisedeck-docs/wiki/Live-Code) (pro) 
 * [Moodscape](https://github.com/noisedeck/noisedeck-docs/wiki/Moodscape) (pro)
 * [Multires Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Multires-Noise) (pro)
