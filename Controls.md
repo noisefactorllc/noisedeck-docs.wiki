@@ -22,7 +22,7 @@
 
 ❓ View the documentation for this module  
 
-⑂ Clone this module (copy its settings to another module)  
+⑂  Clone this module (copy its settings to another module)  
 
 📌 Pin or unpin this module. Pinned modules are "sticky" and will not be randomized to a different module. Their settings WILL be randomized, though.
 
