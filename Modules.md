@@ -40,4 +40,5 @@
 * [Lens](https://github.com/noisedeck/noisedeck-docs/wiki/Lens) (pro)
 * [Lo-Fi](https://github.com/noisedeck/noisedeck-docs/wiki/Lo-Fi)
 * [Mangler](https://github.com/noisedeck/noisedeck-docs/wiki/Mangler)
+* [Pixy-Post](https://github.com/noisedeck/noisedeck-docs/wiki/Pixy-Post) (pro)
 * [Shredder](https://github.com/noisedeck/noisedeck-docs/wiki/Shredder) (pro)
