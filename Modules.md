@@ -8,7 +8,6 @@
 * [Cell Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Cell-Noise)
 * [Distance Field](https://github.com/noisedeck/noisedeck-docs/wiki/Distance-Field) (pro)
 * [Feedback Synth](https://github.com/noisedeck/noisedeck-docs/wiki/Feedback-Synth) (pro)
-* [GIF Buddy](https://github.com/noisedeck/noisedeck-docs/wiki/GIF-Buddy) (pro)
 * [Glypho](https://github.com/noisedeck/noisedeck-docs/wiki/Glypho)
 * [Haywire](https://github.com/noisedeck/noisedeck-docs/wiki/Haywire)
 * [Julia](https://github.com/noisedeck/noisedeck-docs/wiki/Julia)
