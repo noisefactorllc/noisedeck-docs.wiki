@@ -9,9 +9,9 @@ You can use these built-in uniforms:
 * time - a float value for time
 * seed - a random float between 0 and 100
 * resolution - a float vec2 containing the width and height of the canvas
-* f1 - a float between 1 and 100 controlled by a slider
-* f2 - a float between 1 and 100 controlled by a slider
-* f3 - a float between 1 and 100 controlled by a slider
+* f1 - a float between 1 and 100
+* f2 - a float between 1 and 100
+* f3 - a float between 1 and 100
 
 After editing your shader code, use the green Run button to update the module. If there's an error in your code, the editor text will turn red.
 If you get really stuck, you can load a preset or reset the module.
