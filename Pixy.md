@@ -17,7 +17,5 @@ A major feature of Pixy is the ability for you re-import GIFs that you made with
 * Tiling - repeats the image horizontally, vertically, or neither
 * Offset X - moves the image horizontally
 * Offset Y - moves the image vertically
-
-## Pixy Pro Settings
 * Bkg Color - sets the background color for transparent areas 
 * Bkg Opacity - sets the opacity of the background color. Opacity is only effective when used with Coalesce in alpha blending mode
