@@ -13,6 +13,8 @@ You can use these built-in uniforms:
 * f2 - a float between 1 and 100
 * f3 - a float between 1 and 100
 
+Also PI and TAU (PI * 2) are pre-defined for you.
+
 After editing your shader code, use the green Run button to update the module. If there's an error in your code, the editor text will turn red.
 If you get really stuck, you can load a preset or reset the module.
 
