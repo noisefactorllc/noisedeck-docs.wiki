@@ -19,7 +19,6 @@ Noisedeck uses or is inspired by code from the following sources:
 * [Moving zigzag pattern](https://www.shadertoy.com/view/3t2BWW) by fra_michelini
 * [oklab colorspace testing](https://www.shadertoy.com/view/WtccD7) by mattz
 * [py-noisemaker](https://github.com/aayars/py-noisemaker) by Alex Ayars
-* [ranjs](https://github.com/synesenom/ran) by Enys Mones
 * [simplexNoise.js](https://github.com/blindman67/SimplexNoiseJS) by Mark Spronck
 * [The Book of Shaders](https://thebookofshaders.com/) by Patricio Gonzalez Vivo and Jen Lowe
 * [Wagner](https://github.com/spite/Wagner) by Jaume Sanchez
