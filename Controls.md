@@ -16,6 +16,8 @@
 
 ⚙ Configure your settings (pro)
 
+☐ Go fullscreen (pro)
+
 ## Per-Module Controls
 
 &#8803; Toggles a menu of additional settings for such things as random seeds and/or seamless wrapping. Not all modules have these features.
