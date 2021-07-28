@@ -12,7 +12,7 @@ Please note that Noisedeck is a client-side app and we don't have access to your
 * Offset X - moves the image horizontally
 * Offset Y - moves the image vertically
 * Position - snaps the image to the specified location
-* Rotation - rotates the image the specified amount
+* Rotate - rotates the image the specified amount
 
 ## Additional Settings
 
