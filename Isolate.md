@@ -1,6 +1,6 @@
 # Isolate
 
-The Isolate pro mixer module combines the two noise sources and isolates the selected color. In color splash blend mode, all other colors are desaturated. In greenscreen blend mode, the selected color becomes transparent and output from the alternate synth shows through.
+The Isolate pro mixer module combines the two noise sources and isolates the selected color. The selected color becomes transparent and output from the alternate synth shows through.
 
 ![Isolate](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/isolate.gif)
 
