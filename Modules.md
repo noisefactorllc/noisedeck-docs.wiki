@@ -27,6 +27,7 @@
 * [Coalesce](https://github.com/noisedeck/noisedeck-docs/wiki/Coalesce)
 * [Cutoff](https://github.com/noisedeck/noisedeck-docs/wiki/Cutoff)
 * [Feedback Mixer](https://github.com/noisedeck/noisedeck-docs/wiki/Feedback-Mixer) (pro)
+* [Isolate](https://github.com/noisedeck/noisedeck-docs/wiki/Isolate) (pro)
 * [Magic Mashup](https://github.com/noisedeck/noisedeck-docs/wiki/Magic-Mashup) (pro)
 * [Mingler](https://github.com/noisedeck/noisedeck-docs/wiki/Mingler)  
 
