@@ -24,6 +24,7 @@
 * [Value Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Value-Noise) (pro)
 
 ## Mixer Modules
+* [Chroma Key](https://github.com/noisedeck/noisedeck-docs/wiki/Chroma-Key) (pro)
 * [Coalesce](https://github.com/noisedeck/noisedeck-docs/wiki/Coalesce)
 * [Cutoff](https://github.com/noisedeck/noisedeck-docs/wiki/Cutoff)
 * [Feedback Mixer](https://github.com/noisedeck/noisedeck-docs/wiki/Feedback-Mixer) (pro)
