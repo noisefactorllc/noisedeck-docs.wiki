@@ -9,8 +9,7 @@ The Simplex synth module creates basic (but useful!) noise variations.
 * Repeat - sets the number of times the palette repeats
 * Scale - makes the noise larger or smaller
 * Speed - sets the animation speed
-* Mode - selects a style mode for the noise
-* Factor - sets a control value for the mode
+* Ridges - turns on or off applying ridges to the noise
 * Refract - sets the amount to refract the noise
 
 ## Additional Settings
