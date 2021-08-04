@@ -16,3 +16,4 @@ The Simplex synth module creates basic (but useful!) noise variations.
 
 This module has additional settings under the &#8803; menu.
 * Seed - sets the seed that is used to randomize the noise
+* Cycle Colors - turns on or off cycling of the color palette
