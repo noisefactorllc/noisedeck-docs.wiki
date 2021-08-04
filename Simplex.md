@@ -11,9 +11,9 @@ The Simplex synth module creates basic (but useful!) noise variations.
 * Speed - sets the animation speed
 * Mode - selects a style mode for the noise
 * Factor - sets a control value for the mode
+* Refract - sets the amount to refract the noise
 
 ## Additional Settings
 
 This module has additional settings under the &#8803; menu.
 * Seed - sets the seed that is used to randomize the noise
-* Cycle Colors - turns on or off cycling of the color palette
