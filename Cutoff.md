@@ -9,3 +9,4 @@ Please note that not all modes work well with all synth types. a -> b black and 
 ## Settings
 * Mode - selects the blend mode
 * Cutoff - sets the cutoff, or edge of the noise for blending
+* Inverse - toggles the direction of the cutoff
