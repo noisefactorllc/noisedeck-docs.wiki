@@ -2,7 +2,7 @@
 
 The Sine Noise pro synth module combines sine waves to make wavy noise. 
 
-![Sine Wave](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/sine-wave.gif)
+![Sine Noise](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/sine-noise.gif)
 
 ## Settings
 
