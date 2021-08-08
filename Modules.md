@@ -20,6 +20,7 @@
 * [Pixy](https://github.com/noisedeck/noisedeck-docs/wiki/Pixy)
 * [Quadruple Tap](https://github.com/noisedeck/noisedeck-docs/wiki/Quadruple-Tap)
 * [Simplex](https://github.com/noisedeck/noisedeck-docs/wiki/Simplex)
+* [Sine Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Sine-Noise) (pro)
 * [The Blob](https://github.com/noisedeck/noisedeck-docs/wiki/The-Blob)
 * [Truchet](https://github.com/noisedeck/noisedeck-docs/wiki/Truchet)
 * [Value Noise](https://github.com/noisedeck/noisedeck-docs/wiki/Value-Noise) (pro)
