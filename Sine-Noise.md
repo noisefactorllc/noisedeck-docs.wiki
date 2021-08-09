@@ -18,4 +18,5 @@ The Sine Noise pro synth module combines sine waves to make wavy noise.
 
 This module has additional settings under the &#8803; menu.
 * Seed - sets the seed that is used to randomize the noise
+* Motion Blur - blends the noise with previous frame, causing a blur effect
 * Cycle Colors - turns on or off cycling of the color palette
