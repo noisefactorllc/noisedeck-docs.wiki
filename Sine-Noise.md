@@ -11,6 +11,8 @@ The Sine Noise pro synth module combines sine waves to make wavy noise.
 * Loop Offset - selects the function that modifies the noise and causes the animation to loop
 * Loop Scale - makes the looping function larger or smaller
 * Loop Power - makes the looping function more or less intense
+* Refract - sets the amount to refract the noise
+* Ridges - turns on or off applying ridges to the noise
 
 ## Additional Settings
 
