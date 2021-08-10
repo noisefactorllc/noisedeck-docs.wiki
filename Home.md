@@ -16,5 +16,7 @@ Besides the discussion forum, we can be reached on [Twitter](https://twitter.com
 ## Legal Notices
 Please read our [License](https://github.com/noisedeck/noisedeck-docs/wiki/License), [Terms of Service](https://github.com/noisedeck/noisedeck-docs/blob/main/docs/Noisedeck-TOS.pdf), and [Privacy Policy](https://github.com/noisedeck/noisedeck-docs/blob/main/docs/Noisedeck-PrivacyStatement.pdf).
 
+Please note that our policies will be changing to reference our company, Generative Toys, effective September 10, 2021. Updated [Terms of Service](https://github.com/noisedeck/noisedeck-docs/blob/main/docs/Terms%20of%20Service.pdf) and [Privacy Policy](https://github.com/noisedeck/noisedeck-docs/blob/main/docs/Privacy%20Policy.pdf).
+
 ## Credits
 [Credits and Attributions](https://github.com/noisedeck/noisedeck-docs/wiki/Credits)
