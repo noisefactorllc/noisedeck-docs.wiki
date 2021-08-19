@@ -19,4 +19,5 @@ Cosine Palette is a post-processing module that applies a procedural color palet
 ## Additional Settings
 
 This module has additional settings under the &#8803; menu.
+* Mode - select HSV, Oklab, or RGB mode
 * Cycle Colors - turns on or off cycling of the color palette
