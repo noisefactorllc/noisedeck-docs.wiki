@@ -36,7 +36,7 @@
 
 ▶ Toggle autoplay for this setting. Autoplay automatically changes the values for that setting.
 
-⚙ Toggle the autoplay settings menu, which allows you to choose the source, minimum value, and range of the autoplay input.
+⚙ Toggle the autoplay settings menu, which allows you to choose the source, noise seed, minimum value, and range of the autoplay input.
 
 🔒 Lock or unlock this setting. Locked settings will not be randomized.
 
