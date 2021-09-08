@@ -6,7 +6,7 @@
 
 ▶ and ⏸ Play or pause animation. Pausing is useful if you want to save a still image.
 
-💾 Save as PNG, GIF, or MP4. Recording type can be selected via your settings ⚙
+💾 Save as PNG, GIF, or video. Recording type can be selected via your settings ⚙
 
 📖 Load a saved preset
 
@@ -41,6 +41,6 @@
 🔒 Lock or unlock this setting. Locked settings will not be randomized.
 
 ## Recording Controls
-The pro camera module All Seeing Eye has special controls that appear at the bottom of the canvas: a recording mode selector (PNG, GIF, or MP4), and a circular recording button. 
+The pro camera module All Seeing Eye has special controls that appear at the bottom of the canvas: a recording mode selector (PNG, GIF, or video), and a circular recording button. 
 
 Pressing the recording button starts the 3-second countdown to begin recording. The button will turn red when recording starts and return to white when recording has finished.
