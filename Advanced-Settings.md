@@ -28,7 +28,7 @@ Turns on or off the use of temporal denoising.
 
 ### WebM / MP4v2 Settings
 
-The secondary video format is WebM / VP8 on most platforms/browsers, and MP4 / h264 on Mac/iOS Safari.
+The secondary video format is WebM / VP8 on most platforms/browsers, and MP4 / h264 on Mac / iOS Safari.
 
 #### Bitrate
 Controls the quality of the output. Higher values make better quality videos with larger file sizes.
