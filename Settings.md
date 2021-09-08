@@ -37,10 +37,13 @@ You can choose to enable or disable the Noisedeck watermark. (Default is disable
 ## Input
 
 ### Audio In
-Enables or disables audio input. (Default is disabled)
+Enables or disables audio input (Default is disabled)
 
 ### Sensitivity
-Sets the sensitivity for the audio input. (Default will be 50%)
+Sets the sensitivity for the audio input (Default will be 50%)
+
+## Advanced Settings
+Opens the advanced settings menu
 
 ## Reset
-This button resets all of the settings to their default values.
+Resets all of the settings to their default values
