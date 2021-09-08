@@ -20,7 +20,10 @@ You can set the width and height of your Noisedeck output here. You can choose o
 
 If you set the resolution to 64 or less in either direction, Noisedeck will scale the canvas view to fill the default area (720 x 720). This scaled view will not impact the PNG/GIF/MP4 output - it will still match the resolution you have set.  
 
-Please note that the video encoder requires even-numbered resolutions.
+Please note that the MP4 video encoder requires even-numbered resolutions.
+
+### Display Scale %
+Scale the canvas by the specified percentage. This is useful if you want to zoom into a very small canvas or zoom out of a very large canvas without affecting the size of the output. (Default is 100)
 
 ### Duration
 This is the recording length of the GIF or video. (Default 1.5 seconds, minimum is 0 and maximum is 10)
@@ -29,7 +32,12 @@ This is the recording length of the GIF or video. (Default 1.5 seconds, minimum 
 This is the frames per second of the GIF or video. (Default is 20, minimum is 15 and maximum is 60)
 
 ### Recording Type
-Set the output of the main record function to PNG, GIF, or MP4. (Default is PNG)
+Set the output of the main record function to PNG, GIF, or Video. (Default is PNG)
+
+### Video Type
+Selects the type of video to output. The first option is an external MP4 / h264 library, the second option uses the MediaRecorder API.
+
+On most platforms and browsers, the second option is WebM / VP8. On MacOS and iOS with Safari, the second option is another MP4 / h264. There will likely be more options in the future with improved cross-platform browser support.
 
 ### Show Watermark
 You can choose to enable or disable the Noisedeck watermark. (Default is disabled)
