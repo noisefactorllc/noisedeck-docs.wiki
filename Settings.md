@@ -35,9 +35,9 @@ This is the frames per second of the GIF or video. (Default is 20, minimum is 15
 Set the output of the main record function to PNG, GIF, or Video. (Default is PNG)
 
 ### Video Type
-Selects the type of video to output. The first option is an external MP4 / h264 library, the second option uses the MediaRecorder API.
+Selects the type of video to output. The first option uses an external MP4 / h264 library, the second option uses the MediaRecorder API.
 
-On most platforms and browsers, the second option is WebM / VP8. On MacOS and iOS with Safari, the second option is another MP4 / h264. There will likely be more options in the future with improved cross-platform browser support.
+On most platforms and browsers, the second option is WebM / VP8. On MacOS and iOS with Safari, the second option is another version of MP4 / h264. There will likely be more options in the future with improved cross-platform browser support.
 
 ### Show Watermark
 You can choose to enable or disable the Noisedeck watermark. (Default is disabled)
