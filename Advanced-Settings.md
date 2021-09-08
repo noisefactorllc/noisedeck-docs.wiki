@@ -7,7 +7,9 @@ Controls the quality and size of the output. Lower values make better quality bu
 
 #### Worker Scripts
 Sets the number of helper scripts used for GIF rendering. More workers should be faster but will use more memory.
-* Dither - sets the dither type, or turns it off. Dithering can help reduce the appearance of color bands in the output.
+
+#### Dither
+Sets the dither type, or turns it off. Dithering can help reduce the appearance of color bands in the output.
 
 ## Video Settings
 
