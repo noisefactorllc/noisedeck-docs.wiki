@@ -43,7 +43,7 @@ Enables or disables audio input (Default is disabled)
 Sets the sensitivity for the audio input (Default will be 50%)
 
 ## Advanced Settings
-Opens the advanced settings menu
+Opens the [advanced settings](https://github.com/noisedeck/noisedeck-docs/wiki/Advanced-Settings) menu
 
 ## Reset
 Resets all of the settings to their default values
