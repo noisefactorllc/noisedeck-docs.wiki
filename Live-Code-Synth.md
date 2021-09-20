@@ -1,17 +1,17 @@
 # Live-Code-Synth
 
-This pro synth allows you to write your own shader code! If you're not familiar with shaders, [https://thebookofshaders.com/](https://thebookofshaders.com/) is a great place to start.
+This pro synth allows you to create your own synth module by writing shader code. 
 
-![Live-Code-Synth](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/live-code.gif)
+See [Live Code Help](https://github.com/noisedeck/noisedeck-docs/wiki/Live-Code-Help) for more info and help.
 
 You can use these built-in uniforms:
 
 * time - a float value for time
 * seed - a random float between 0 and 100
 * resolution - a float vec2 containing the width and height of the canvas
-* f1 - a float between 1 and 100
-* f2 - a float between 1 and 100
-* f3 - a float between 1 and 100
+* f1 - a float between 0 and 100
+* f2 - a float between 0 and 100
+* f3 - a float between 0 and 100
 
 Also PI and TAU (PI * 2) are pre-defined for you.
 
