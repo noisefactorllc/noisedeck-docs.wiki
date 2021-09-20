@@ -1,7 +1,8 @@
 # Live Code Help
 
-## Limitations
-The live-code modules are a stopgap measure until we implement the planned feature of user-created modules. As such, we are not planning to expend a lot of energy improving them.
+The live-code modules allow you to create simple synth, mixer, and post modules by editing shaders. If you're not familiar with shaders, [https://thebookofshaders.com/](https://thebookofshaders.com/) is a great place to start. 
+
+These modules are a stopgap measure until we implement the planned feature of full user-created modules. As such, we are not planning to expend a lot of energy improving them.
 
 ## Helpful Hints
 You can map the uniform inputs (f1 - f7), which are coded as float values between 0 - 100, to other float ranges or other types entirely.
