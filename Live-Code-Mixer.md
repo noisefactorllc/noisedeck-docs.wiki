@@ -1,6 +1,6 @@
 # Live-Code-Mixer
 
-This pro mixer allows you to create your own mixer module by writing your own shader code. The basic idea is to combine the output of synth1 and synth2 in some interesting way. 
+This pro mixer allows you to create your own mixer module by writing shader code. The basic idea is to combine the output of synth1 and synth2 in some interesting way. 
 
 See [Live Code Help](https://github.com/noisedeck/noisedeck-docs/wiki/Live-Code-Help) for more info and help.
 
