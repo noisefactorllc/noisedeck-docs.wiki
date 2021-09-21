@@ -39,4 +39,4 @@ Each live-code module serves a specific function. [Live-code-synth](https://gith
 ## Debugging
 If your shader fails to compile, the text in the editor will turn red. You can see the compile error in your browser's developer console. Some common errors include missing semicolons, missing decimal points in float values, and type mismatches. 
 
-We are unable to assist you with shader creation and debugging. You may be able to ask for help from the community in the [discussion forums](https://github.com/noisedeck/noisedeck-docs/discussions).
+We cannot assist you with shader creation and debugging. You can ask for help from the community in the [discussion forums](https://github.com/noisedeck/noisedeck-docs/discussions).
