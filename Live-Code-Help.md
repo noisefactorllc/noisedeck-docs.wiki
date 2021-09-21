@@ -3,10 +3,10 @@
 The live-code modules allow you to create simple synth, mixer, and post modules by editing shaders. If you're not familiar with shaders, [https://thebookofshaders.com/](https://thebookofshaders.com/) is a great place to start. 
 
 ## Limitations
-These modules are a stopgap measure until we implement the planned feature of full user-created modules. As such, we are not planning to expend a lot of energy improving these modules or the code editor.
+These modules are a stopgap measure until we implement the planned feature of full user-created modules. As such, we are not planning to expend much energy improving these modules or the code editor.
 
 ## Helpful Hints
-Each live-code module has built-in uniforms for `time`, `resolution`, and random `seed`, plus at least one slider-controlled vinput alue (`f1` - `f7`).
+Each live-code module has built-in uniforms for `time`, `resolution`, and random `seed`, plus at least one slider-controlled input value (`f1` - `f7`).
 
 You can map the uniform inputs (`f1` - `f7`), which are coded as float values between 0 - 100, to other float ranges or other types entirely.
 
@@ -28,6 +28,9 @@ if (f1 < 50.0) {
 } else {
     // do something else
 }
+
+// make a vec3 out of f1, f2 and f3
+vec3 color = vec3(f1, f2, f3) * 0.01;
 ```
 
 ## Module Roles
