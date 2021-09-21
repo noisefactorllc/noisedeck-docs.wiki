@@ -1,6 +1,6 @@
 # Live-Code-Post
 
-This pro post module allows you to create your own post processing effects by writing your own shader code.  
+This pro post module allows you to create your own post processing effects by writing shader code.  
 
 See [Live Code Help](https://github.com/noisedeck/noisedeck-docs/wiki/Live-Code-Help) for more info and help.
 
