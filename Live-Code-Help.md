@@ -34,7 +34,7 @@ vec3 color = vec3(f1, f2, f3) * 0.01;
 ```
 
 ## Module Roles
-Each live-code module serves a specific function. [Live-code-synth](https://github.com/noisedeck/noisedeck-docs/wiki/Live-Code-Synth) creates a synth module and has no inputs other than the `f1` - `f5` sliders. [Live-code-mixer](https://github.com/noisedeck/noisedeck-docs/wiki/Live-Code-Mixer) takes the output from synth1 and synth2 as texture inputs and combines them. [Live-code-post](https://github.com/noisedeck/noisedeck-docs/wiki/Live-Code-Post) takes the mixer output (or the active synth output if only one synth is enabled) as a texture input and performs post processing on it.
+Each live-code module serves a specific function. [Live-code-synth](https://github.com/noisedeck/noisedeck-docs/wiki/Live-Code-Synth) creates a synth module with no inputs other than the `f1` - `f5` sliders. [Live-code-mixer](https://github.com/noisedeck/noisedeck-docs/wiki/Live-Code-Mixer) takes the output from synth1 and synth2 and combines them. [Live-code-post](https://github.com/noisedeck/noisedeck-docs/wiki/Live-Code-Post) takes the mixer output (or the active synth output if only one synth is enabled) and performs post processing on it.
 
 ## Debugging
 If your shader fails to compile, the text in the editor will turn red. You can see the compile error in your browser's developer console. Some common errors include missing semicolons, missing decimal points in float values, and type mismatches. 
