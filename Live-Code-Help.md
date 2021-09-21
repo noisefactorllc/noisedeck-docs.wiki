@@ -20,7 +20,7 @@ float val = map(f1, 0.0, 100.0, -1.0, 1.0);
 // convert f1 to an integer
 int val = int(f1);
 
-// treat f1 as a boolean
+// use f1 like a boolean
 if (f1 < 50.0) {
     // do something
 } else {
