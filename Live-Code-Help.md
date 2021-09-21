@@ -6,6 +6,8 @@ The live-code modules allow you to create simple synth, mixer, and post modules 
 These modules are a stopgap measure until we implement the planned feature of full user-created modules. As such, we are not planning to expend a lot of energy improving these modules or the code editor.
 
 ## Helpful Hints
+Each live-code module has built-in uniforms for `time`, `resolution`, and random `seed`, plus at least one slider-controlled value (f1 - f7).
+
 You can map the uniform inputs (f1 - f7), which are coded as float values between 0 - 100, to other float ranges or other types entirely.
 
 ```
