@@ -9,7 +9,7 @@ You can use these built-in uniforms:
 * `time` - a float value for time
 * `seed` - a randomized float between 0 and 100
 * `resolution` - a float vec2 containing the width and height of the canvas
-* `mixerTex` - a sampler2D containing the output of the mixer, or just synth1 or synth2 if only one synth is active
+* `mixerTex` - a sampler2D containing the output of the mixer, or just the active synth if only one is enabled
 * `f1` - a float between 0 and 100
 * `f2` - a float between 0 and 100
 * `f3` - a float between 0 and 100
