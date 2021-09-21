@@ -1,6 +1,6 @@
 # Live Code Help
 
-The live-code modules allow you to create simple synth, mixer, and post modules by editing shaders. If you're not familiar with shaders, [https://thebookofshaders.com/](https://thebookofshaders.com/) is a great place to start. 
+The live-code modules allow you to create simple synth, mixer, and post modules by editing shaders. If you're not familiar with shaders, [https://thebookofshaders.com/](https://thebookofshaders.com/) is a great place to start learning. 
 
 ## Limitations
 These modules are a stopgap measure until we implement the planned feature of full user-created modules. As such, we are not planning to expend much energy improving these modules or the code editor.
