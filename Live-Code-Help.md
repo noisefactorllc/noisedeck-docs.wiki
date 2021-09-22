@@ -5,6 +5,8 @@ The live-code modules allow you to create simple synth, mixer, and post modules 
 ## Limitations
 These modules are a stopgap measure until we implement the planned feature of full user-created modules. As such, we are not planning to expend much energy improving these modules or the code editor.
 
+There is currently no interface for importing/exporting or deleting presets.
+
 ## Helpful Hints
 Each live-code module has built-in uniforms for `time`, `resolution`, and random `seed`, plus at least one slider-controlled input value (`f1` - `f7`).
 
