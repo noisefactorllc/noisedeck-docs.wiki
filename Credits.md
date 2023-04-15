@@ -13,6 +13,7 @@ Noisedeck uses or is inspired by code from the following sources:
 * [GLSL 2D Simplex](https://github.com/ashima/webgl-noise/blob/master/src/noise2D.glsl) by Ian McEwan, Ashima Arts
 * [GLSL bicubic interpolation](https://observablehq.com/@riccardoscalco/glsl-bicubic-interpolation) by Riccardo Scalco
 * [glsl-blend](https://github.com/jamieowen/glsl-blend) by Jamie Owen
+* [GLSL PCG prng](https://github.com/riccardoscalco/glsl-pcg-prng) by Riccardo Scalco
 * [h264-mp4-encoder](https://github.com/TrevorSundberg/h264-mp4-encoder) by Trevor Sundberg
 * [hsv2rgb](https://gist.github.com/yiwenl/745bfea7f04c456e0101) Gist by Yi-wen Lin
 * [Julia shader](http://nuclear.mutantstargoat.com/articles/sdr_fract/) by John Tsiombikas
