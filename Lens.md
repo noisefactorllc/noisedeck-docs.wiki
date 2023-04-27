@@ -16,3 +16,9 @@ Lens is a pro post-processing module that provides lens distortion, chromatic ab
 * Distortion - sets the strength of the distortion
 * Intensity - adjusts the brightness and contrast of the output
 * Saturation - adjusts the saturation of the output
+
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+
+* Aspect Lens - apply aspect ratio correction to lens
