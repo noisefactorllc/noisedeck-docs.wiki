@@ -20,3 +20,9 @@ Likewise, synth and mixer settings become very sensitive when using feedback. Fi
 * Feedback - sets the intensity of the feedback
 * Refract A->B - displaces noise A by B's brightness
 * Refract B->A - displaces noise B by A's brightness
+
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+
+* Aspect Lens - apply aspect ratio correction to lens
