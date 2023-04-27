@@ -16,3 +16,9 @@ Likewise, mixer and post-processing settings become very sensitive when using fe
 * Intensity - make the feedback darker or brighter across frames
 * Aberration - contribute chromatic aberration to the accumulated frames
 * Lens - contribute lens distortion to the accumulated frames
+
+## Additional Settings
+
+This module has additional settings under the &#8803; menu.
+
+* Aspect Lens - apply aspect ratio correction to lens
