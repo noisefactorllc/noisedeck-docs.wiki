@@ -19,3 +19,4 @@ Shredder is a playful pro post-processing module that cuts the input into styliz
 
 This module has additional settings under the &#8803; menu.
 * Seed - sets the seed that is used to randomize the noise
+* Aspect Lens - apply aspect ratio correction to lens
