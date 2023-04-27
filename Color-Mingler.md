@@ -2,7 +2,7 @@
 
 The Color Mingler pro post-processing module offers allows application of two palettes using various shapes and noise functions for controlling the blending behavior and a variety of blend modes.
 
-![Mingler](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/mingler.gif)
+![Color Mingler](https://github.com/noisedeck/noisedeck-docs/blob/main/examples/color-mingler.gif)
 
 ## Settings
 * Palette 1 - selects the first color palette to use
