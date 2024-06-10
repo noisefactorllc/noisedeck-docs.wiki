@@ -8,7 +8,7 @@ Not sure where to start? The [Noisedeck Overview](https://github.com/noisedeck/n
 We are now tracking our development on the [Noisedeck Roadmap](https://github.com/noisedeck/noisedeck-docs/projects/1).  
 
 ## Contacting Us
-Besides the discussion forum, we can be reached on [Twitter](https://twitter.com/noisedeck) or by [email](mailto:noisedeck.art@gmail.com).
+We are reachable on <a href="https://genart.social/@generativetoys">Mastodon</a> or by <a href="mailto:toys@generative.toys">email</a>.
 
 ## Legal Notices
 Please read our [License](https://github.com/noisedeck/noisedeck-docs/wiki/License), [Terms of Service](https://github.com/noisedeck/noisedeck-docs/blob/main/docs/Noisedeck-TOS.pdf), and [Privacy Policy](https://github.com/noisedeck/noisedeck-docs/blob/main/docs/Noisedeck-PrivacyStatement.pdf).
