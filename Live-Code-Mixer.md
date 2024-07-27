@@ -2,7 +2,7 @@
 
 This pro mixer allows you to create your own mixer module by writing shader code. The basic idea is to combine the output of synth1 and synth2 in some interesting way. 
 
-See [Live Code Help](https://github.com/noisedeck/noisedeck-docs/wiki/Live-Code-Help) for more info and help.
+See [Live Code Help](https://github.com/noisedeck/noisedeck2-docs/wiki/Live-Code-Help) for more info and help.
 
 You can use these built-in uniforms:
 
@@ -25,8 +25,4 @@ Once you get your code in a good place, you can save the shader as a preset.
 * Save Preset - Saves the current code as a preset with the specified name
 * Code - Toggles visibility of the code editor
 * f1 - Sets the value of uniform `f1`
-
-## Additional Settings
-
-This module has additional settings under the &#8803; menu.
-* Seed - sets the value of the `seed` uniform
+* Seed - Sets the value of the uniform `seed`
