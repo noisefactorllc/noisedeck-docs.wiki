@@ -1,11 +1,8 @@
 # Welcome to Noisedeck's Documentation!
 
-This wiki contains the latest documentation for Noisedeck. 
+This wiki contains archived documentation for the original version of Noisedeck. You may want our [current version documentation](https://github.com/noisedeck/noisedeck2-docs/wiki) instead.
 
 Not sure where to start? The [Noisedeck Overview](https://github.com/noisedeck/noisedeck-docs/wiki/Noisedeck-Overview) is a good place.
-
-## Roadmap
-We are now tracking our development on the [Noisedeck Roadmap](https://github.com/noisedeck/noisedeck-docs/projects/1).  
 
 ## Contacting Us
 We are reachable on <a href="https://genart.social/@generativetoys">Mastodon</a> or by <a href="mailto:toys@generative.toys">email</a>.
